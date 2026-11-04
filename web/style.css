@@ -609,3 +609,79 @@ dialog.evacuation-map-dialog:not([open]) { display: none; }
 .map-version-status { margin: 12px 0 18px; padding: 12px 14px; border: 1px solid #ffffff25; border-radius: 7px; background: #ffffff05; color: #dedde4; font-size: 13px; line-height: 1.6; }
 .map-version-status p { margin: 4px 0; }
 .map-version-status .download-link { display: inline-block; margin-top: 6px; }
+/* Layered campus model, sharing the canonical 2D map coordinates. */
+.campus3d { margin-top: 18px; border: 1px solid #d6e0e6; border-radius: 18px; overflow: hidden; background: #f5f8fa; color: #243644; }
+.campus3d-toolbar { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:14px 18px; background:#fff; border-bottom:1px solid #e3e9ed; }
+.campus3d-search { position:relative; flex:1; max-width:490px; }
+.campus3d-search-row { display:flex; gap:8px; align-items:center; border:1px solid #cfdbe3; border-radius:10px; padding:5px 6px 5px 12px; background:#f6f9fb; }
+.campus3d-search-row > span { font-size:25px; line-height:1; }
+.campus3d-search-row input { width:100%; min-width:0; border:0; background:transparent; outline:0; box-shadow:none; padding:6px 0; color:#243644; font-size:14px; }
+.campus3d-search-row:focus-within { outline:2px solid #568799; outline-offset:2px; }
+.campus3d button { cursor:pointer; font:inherit; }
+.campus3d button:focus-visible { outline:3px solid #df833b; outline-offset:3px; }
+.campus3d-search-row button { background:#243f50; border:0; border-radius:7px; color:#fff; padding:8px 13px; font-size:12px; font-weight:650; }
+.campus3d-results { position:absolute; z-index:20; top:100%; left:0; right:0; list-style:none; margin:7px 0 0; padding:6px; max-height:340px; overflow:auto; border:1px solid #d7e0e7; border-radius:11px; background:white; box-shadow:0 12px 36px #24364426; }
+.campus3d-results li button { display:flex; flex-direction:column; gap:3px; width:100%; padding:10px 12px; text-align:left; border:0; border-radius:7px; background:none; color:#243644; }
+.campus3d-results li button:hover { background:#edf3f6; }
+.campus3d-results small { color:#657a89; font-size:12px; }
+.campus3d-no-results { padding:12px; }
+.campus3d-view-switch { display:flex; gap:5px; }
+.campus3d-view-switch button { background:white; border:1px solid #d6e0e6; border-radius:7px; padding:9px 12px; color:#405c6c; font-size:12px; white-space:nowrap; }
+.campus3d-viewport { position:relative; height:clamp(480px,67vh,820px); min-height:480px; isolation:isolate; }
+.campus3d-canvas { position:absolute; inset:0; overflow:hidden; z-index:0; }
+.campus3d-canvas canvas { display:block; width:100%; height:100%; cursor:grab; outline-offset:-4px; }
+.campus3d-canvas canvas:active { cursor:grabbing; }
+.campus-label-layer { position:absolute; inset:0; pointer-events:none; overflow:hidden; }
+.campus-label { position:absolute; left:0; top:0; pointer-events:auto; white-space:nowrap; margin:0; line-height:1.2; color:#3d5968; border:1px solid #bcced5; border-radius:5px; padding:3px 6px; background:#fffffff2; box-shadow:0 2px 6px #233c4d15; font-family:inherit; font-size:11px !important; font-weight:650; }
+.campus-label[hidden] { display:none; }
+.campus-label-building { min-width:30px; min-height:28px; display:flex; align-items:center; justify-content:center; font-size:15px !important; font-weight:800; padding:5px 9px; border:2px solid white; border-radius:8px; color:#fff; background:#263f51; box-shadow:0 3px 10px #1c344a40; z-index:3; }
+.campus-label-zone { border:1px solid var(--place-color); border-left:5px solid var(--place-color); color:var(--place-color); padding:6px 9px; font-size:12px !important; z-index:2; }
+.campus-label.is-selected { border:2px solid #d9752a; color:#8b4218; background:#fff3e5; z-index:5; }
+.campus-label-building.is-selected { border-color:#fff; color:#fff; background:#95521e; box-shadow:0 0 0 2px #e1a366,0 4px 12px #62341530; }
+.campus-route-label { font-size:11px!important; color:#272c35; border-color:#808892; pointer-events:none; }
+.campus3d-caption { position:absolute; top:22px; left:22px; font-size:12px; font-weight:750; letter-spacing:1.6px; display:flex; align-items:center; gap:8px; pointer-events:none; }
+.campus3d-caption small { font-size:10px; letter-spacing:.6px; font-weight:500; color:#698190; margin-left:5px; }
+.campus3d-live-dot { width:6px; height:6px; border-radius:50%; background:#477e8d; }
+.campus3d-floor-rail { position:absolute; right:18px; top:20px; display:flex; flex-direction:column; gap:4px; background:#ffffffed; padding:7px; border:1px solid #d5e0e6; border-radius:10px; box-shadow:0 3px 12px #2845560a; }
+.campus3d-floor-rail span { font-size:8px; letter-spacing:1.2px; text-align:center; margin:1px 0 4px; color:#647c8a; }
+.campus3d-floor-rail button { width:42px; height:37px; background:none; border:0; border-radius:6px; color:#597181; font-size:12px; }
+.campus3d-floor-rail button[aria-pressed=true] { background:#294c5d; color:white; }
+.campus3d-navigation { position:absolute; right:18px; bottom:22px; display:grid; grid-template-columns:34px 34px; gap:4px; background:#ffffffed; border:1px solid #d6e0e6; padding:5px; border-radius:10px; }
+.campus3d-navigation button { height:34px; background:none; border:0; color:#3b5768; font-size:21px; border-radius:5px; }
+.campus3d-navigation button:hover,.campus3d-view-switch button:hover { background:#e6eef2; }
+.campus3d-explode { position:absolute; bottom:24px; left:20px; display:flex; gap:7px; align-items:center; padding:9px 12px; background:#ffffffed; border:1px solid #d6e0e6; border-radius:8px; color:#405e6f; font-size:12px; }
+.campus3d-explode input { accent-color:#294c5d; }
+.campus3d-selection { position:absolute; bottom:82px; left:20px; display:flex; align-items:center; gap:10px; padding:12px 14px; background:#fff; border:1px solid #e4c3a3; border-radius:11px; box-shadow:0 4px 20px #2b475b12; max-width:calc(100% - 124px); }
+.campus3d-selection > div { display:flex; flex-direction:column; gap:3px; }
+.campus3d-selection strong { font-size:16px; }
+.campus3d-selection small { color:#718391; font-size:12px; }
+.campus3d-selection button { background:#f6eee5; border:0; border-radius:6px; padding:7px; color:#9b521e; }
+.campus3d-footer { background:white; padding:14px 20px; border-top:1px solid #dbe5ec; }
+.campus3d-zones { display:flex; flex-wrap:wrap; gap:7px 18px; }
+.campus3d-zones button { display:flex; align-items:center; gap:7px; padding:4px 0; font-size:12px; border:0; background:none; color:#3c5666; }
+.campus3d-zones i { display:inline-block; width:18px; height:4px; border-radius:2px; }
+.campus3d-help { margin:11px 0 3px; color:#657c8a; font-size:12px; }
+.campus3d-note { margin:0; color:#84939c; font-size:11px; }
+.campus3d-loading { position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; background:#eef3f6; padding:30px; text-align:center; color:#486273; }
+.campus3d button:disabled { opacity:.45; cursor:default; }
+@media (max-width:650px) {
+  .campus3d { border-radius:12px; }
+  .campus3d-toolbar { flex-direction:column; align-items:stretch; padding:10px; gap:8px; }
+  .campus3d-search { max-width:none; }
+  .campus3d-view-switch button { flex:1; padding:7px 10px; }
+  .campus3d-viewport { height:530px; min-height:0; }
+  .campus3d-caption { top:16px; left:12px; font-size:9px; gap:6px; }
+  .campus3d-caption small { font-size:8px; }
+  .campus3d-floor-rail { top:44px; right:9px; padding:4px; }
+  .campus3d-floor-rail button { width:34px; height:34px; }
+  .campus3d-navigation { right:9px; bottom:14px; grid-template-columns:31px 31px; }
+  .campus3d-explode { left:10px; bottom:15px; font-size:11px; padding:8px; }
+  .campus3d-selection { bottom:65px; left:10px; max-width:calc(100% - 99px); padding:9px; }
+  .campus3d-selection small { font-size:10px; }
+  .campus3d-footer { padding:12px; }
+  .campus3d-zones { gap:5px 12px; }
+  .campus3d-zones button { font-size:11px; }
+  .campus-label-zone { font-size:10px !important; padding:4px 5px; }
+  .campus-label-building { font-size:12px !important; min-width:25px; min-height:25px; padding:4px 6px; }
+}
+.campus-floor-label { background:#386b83; border:2px solid #fff; color:white; font-size:13px!important; }

@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { Campus3D } from "../features/campus3d/Campus3D.js";
 import { Link } from "react-router-dom";
 import { evacuationDestination } from "../features/evacuation/formatters.js";
 import { EvacuationPeriodPicker, EvacuationRoomDetails, scheduleEntryNote } from "../features/evacuation/room-details.js";
@@ -26,6 +27,7 @@ function sourceProvenance(overview: EvacuationOverview) {
     ?? "not shown on the supplied image";
   const verified = overview.provenance.verifiedOn ?? "not recorded";
 
+  if (overview.diagram) return `Campus base: ${sourceName} (${revision}). Zones: ${overview.diagram.publisher}, ${overview.diagram.publishedOn}. ${overview.diagram.note}`;
   if (overview.provenance.sourceKind === "official_site_map") {
     return `School site map: ${sourceName}. Map revision date: ${revision}. Evacuation routes and assembly points have not been verified.`;
   }
@@ -39,6 +41,7 @@ export function EvacuationPage() {
   const showToast = useToast();
   const { overview, entries, mapSize, overviewError, scheduleError } = useEvacuationData();
   const [viewerOpen, setViewerOpen] = useState(false);
+  const [focusRoomId, setFocusRoomId] = useState<string>();
   const [selectedPeriod, setSelectedPeriod] = useState<number | null>(null);
   const infoDialog = useRef<HTMLDialogElement>(null);
   const mapDialog = useRef<HTMLDialogElement>(null);
@@ -101,7 +104,7 @@ export function EvacuationPage() {
         >
           <div className="panel-heading">
             <div className="evacuation-title-group">
-              <h1 id="evacuation-title">Campus Map & Evacuation Status</h1>
+              <h1 id="evacuation-title">Evacuation Zones</h1>
               <button
                 className="map-info-button"
                 type="button"
@@ -115,12 +118,12 @@ export function EvacuationPage() {
               <a
                 className="download-link"
                 href="/evacuation-map.png"
-                download="gunn-campus-map-2026.png"
+                download="gunn-evacuation-zones-2026.png"
                 onClick={event => {
                   if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
                   event.preventDefault();
                   void import("../features/maps/download-public-map.js")
-                    .then(({ downloadPublicMap }) => downloadPublicMap("/map.webp", "gunn-campus-map-2026.png"))
+                    .then(({ downloadPublicMap }) => downloadPublicMap("/evacuation-map.webp", "gunn-evacuation-zones-2026.png"))
                     .catch(error => showToast(error instanceof Error ? error.message : "The PNG could not be downloaded."));
                 }}
               >
@@ -132,7 +135,7 @@ export function EvacuationPage() {
           <p className="map-help" role="status">
             {overview?.routesAvailable
               ? "Room assembly assignments are based on the verified school evacuation plan."
-              : "This September 3, 2026 school site map has no evacuation routes or assembly points. Room assembly assignments are unconfirmed."}
+              : "Four zones from the October 22 school notice, redrawn on our 2026 campus map. K12 goes to Senior Quad. Reference redraw; follow current school staff directions."}
             {" "}Follow current school staff directions during an emergency.
           </p>
           {overview && (
@@ -154,35 +157,7 @@ export function EvacuationPage() {
             </p>
           )}
 
-          <div className="evacuation-map-frame">
-            <button
-              className="evacuation-map-open"
-              type="button"
-              aria-label="Open interactive campus map"
-              onClick={openViewer}
-            >
-              <span className="evacuation-map-art">
-                <img
-                src={siteUrl("/map.webp")}
-                  alt="Gunn school site map dated September 3, 2026, without evacuation routes. Open the map to zoom and pan."
-                />
-              </span>
-            </button>
-            {markerEntries.length > 0 && (
-              <span
-                className="evacuation-schedule-overlays"
-                role="group"
-                aria-label="Your schedule rooms on the campus map"
-              >
-                <ScheduleMarkers
-                  entries={markerEntries}
-                  mapSize={mapSize}
-                  prefix="page"
-                  onSelect={scrollToEntry}
-                />
-              </span>
-            )}
-          </div>
+          <Campus3D focusRoomId={focusRoomId} onOpen2D={openViewer} />
 
           {entries.length > 0 && (
             <section
@@ -216,6 +191,7 @@ export function EvacuationPage() {
                         P{entry.period}
                       </span>
                       <strong>{entryRoute(entry)}</strong>
+                      {entry.status === "located" && <button type="button" className="download-link" onClick={() => setFocusRoomId(entry.id)}>Locate in 3D</button>}
                       <small>
                         {entry.building
                           ? buildingName(entry.building)
@@ -255,6 +231,7 @@ export function EvacuationPage() {
           </button>
         </div>
         <div className="route-groups" aria-live="polite">
+          {overview?.diagram?.zones.map(zone => <article className="panel route-group" key={zone.number} style={{"--route-color": zone.color} as CSSVariables}><h3>{zone.number}. {zone.name}</h3><p>{zone.buildings.join(", ")}</p></article>)}
           {overview?.routesAvailable && Object.entries(overview.groups).map(([key, group]) => {
             const style = { "--route-color": group.color } as CSSVariables;
 
@@ -346,7 +323,7 @@ export function EvacuationPage() {
           <div ref={viewerArt} className="evacuation-map-art">
             <img
               ref={viewerImage}
-              src={siteUrl("/map.webp")}
+              src={siteUrl("/evacuation-map.webp")}
               alt="Gunn school site map dated September 3, 2026, without evacuation routes."
             />
             {markerEntries.length > 0 && (

@@ -1,0 +1,70 @@
+{
+  "publisher": "Ryan Lundell",
+  "title": "Gunn Safety Committee Update: Evacuation Reminders and Ways to Help",
+  "publishedOn": "2026-10-22",
+  "checkedOn": "2026-11-03",
+  "sourceUrl": "https://pausd.schoology.com/course/8470233134/update/8620782516",
+  "attachmentUrl": "https://pausd.schoology.com/attachment/3575238267/docviewer",
+  "originalFilename": "GunnCampusMap2025.png_1964x1324.pdf",
+  "sourceFile": "src/map/GunnCampusMap2025.png_1964x1324.pdf",
+  "sourceSha256": "6f96d9da0716a6b86d8074d2ff5b07cacd77daa14689185d3af10163b2c7de40",
+  "areasFromWrittenNotice": [
+    {
+      "name": "Senior Quad",
+      "buildings": [
+        "F",
+        "H",
+        "G1–G7",
+        "K12"
+      ],
+      "number": 1,
+      "color": "#d43f31"
+    },
+    {
+      "name": "Freshman Quad",
+      "buildings": [
+        "P",
+        "S",
+        "M"
+      ],
+      "number": 2,
+      "color": "#245dda"
+    },
+    {
+      "name": "Football Field",
+      "buildings": [
+        "J",
+        "N"
+      ],
+      "number": 3,
+      "color": "#272c35"
+    },
+    {
+      "name": "Titan Plaza",
+      "buildings": [
+        "A–E",
+        "K except K12",
+        "L",
+        "Bow Gym",
+        "Titan Gym"
+      ],
+      "number": 4,
+      "color": "#16864a"
+    }
+  ],
+  "prepInstructions": "Students on prep report in front of the admin building; students on PE prep report to their PE teacher.",
+  "notes": [
+    "The written October 22 notice explicitly places K12 in Senior Quad, unlike the older hand-drawn green group range in the attached diagram.",
+    "The PDF uses a 2025 campus base and contains PDF annotations. Preserve the original file and do not treat it as the current room inventory.",
+    "The rejected 2019 all-to-football-field tracing is not used. The four-zone redraw uses this school reference and the October 22 K12 destination exception; exact new-base paths remain unconfirmed."
+  ],
+  "rendering": {
+    "status": "reference_redraw",
+    "overlayFile": "src/map/evacuation-zones-overlay.svg",
+    "imageSize": [
+      2448,
+      1584
+    ],
+    "note": "Colored lines follow corridors in the supplied PDF, aligned to the September 2026 base. Senior Quad is placed between E and P, with the red corridor extended to that quad; the green endpoint extends to the three-canopy quad. These placements follow the user’s current-campus corrections. Exact paths on this redrawn base remain unconfirmed. K12 is outlined for its updated destination; no K12 path is supplied or inferred."
+  }
+}

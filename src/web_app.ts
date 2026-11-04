@@ -176,12 +176,15 @@ export function createApp(outputDir = resolve(ROOT, 'output'), options: AppOptio
         '/pwa-icon-192.png': ['web/pwa-icon-192.png', 'image/png'],
         '/pwa-icon-512.png': ['web/pwa-icon-512.png', 'image/png'],
         '/map.webp': ['dist/web/map.webp', 'image/webp'],
-        '/evacuation-map.webp': ['dist/web/map.webp', 'image/webp'],
+        '/evacuation-map.webp': ['dist/web/evacuation-map.webp', 'image/webp'],
+        '/campus-ground.webp': ['dist/web/campus-ground.webp', 'image/webp'],
         '/map.png': ['src/map/gunn_site_map.png', 'image/png'],
-        '/evacuation-map.png': ['src/map/gunn_site_map.png', 'image/png'],
+        '/evacuation-map.png': ['dist/web/evacuation-map.png', 'image/png'],
       };
 
       let file = files[pathname];
+      const modelAsset = pathname.match(/^\/models\/([a-zA-Z0-9][a-zA-Z0-9._-]*\.glb)$/);
+      if (modelAsset) file = [resolve(ROOT, 'dist/web/models', modelAsset[1]), 'model/gltf-binary'];
       let cacheControl = REVALIDATE_STATIC;
       if (generatedMap) {
         file = [resolve(outputDir, generatedMap[1]), 'image/png'];

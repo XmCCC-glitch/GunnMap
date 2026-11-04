@@ -1,5 +1,6 @@
 import type { EvacuationInfo } from "../rooms/types.js";
 import type { EvacuationReview } from "../../../../src/domain/evacuation-review.js";
+import type { EvacuationDiagram } from "../../../../src/domain/evacuation-diagram.js";
 
 export interface EvacuationGroupInfo {
   title: string;
@@ -22,6 +23,7 @@ export interface EvacuationOverview {
   };
   review: EvacuationReview;
   routesAvailable: boolean;
+  diagram?: EvacuationDiagram;
   groups: Record<string, EvacuationGroupInfo>;
   inventoryExceptions: Record<string, string>;
   validationIssues: string[];

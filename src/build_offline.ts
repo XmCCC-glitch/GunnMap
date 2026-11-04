@@ -10,6 +10,8 @@ const resources: Record<string, string[]> = {
   '/ui.css': ['dist/web/ui.css'],
   '/style.css': ['web/style.css'],
   '/map.webp': ['dist/web/map.webp'],
+  '/evacuation-map.webp': ['dist/web/evacuation-map.webp'],
+  '/campus-ground.webp': ['dist/web/campus-ground.webp'],
   '/manifest.webmanifest': ['web/manifest.webmanifest'],
   '/icon.svg': ['web/icon.svg'],
   '/apple-touch-icon.png': ['web/apple-touch-icon.png'],
@@ -30,11 +32,15 @@ const apiInputs = [
   'src/validate_map_data.ts',
   'src/domain/room-matching.ts',
   'src/map_revision.ts',
+  'src/map/evacuation-reference-2026-10-22.json',
   'src/map/gunn_site_map.png',
 ];
 for (const path of ['/api/rooms', '/api/offline-rooms', '/api/evacuation-data']) resources[path] = apiInputs;
 for (const name of (await readdir(resolve(root, 'dist/web/assets'))).sort()) {
   if (/\.(?:js|css|woff2?|svg|png|webp)$/.test(name)) resources[`/assets/${name}`] = [`dist/web/assets/${name}`];
+}
+for(const name of (await readdir(resolve(root,'dist/web/models'))).sort()){
+  if(/^[a-zA-Z0-9][a-zA-Z0-9._-]*\.glb$/.test(name))resources[`/models/${name}`]=[`dist/web/models/${name}`];
 }
 const manifest = await Promise.all(Object.entries(resources).map(async ([url, inputs]) => {
   const fingerprint = createHash('sha256');

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2448" height="1584" viewBox="0 0 2448 1584">
+  <title>Gunn evacuation zones - October 22, 2026 school notice</title>
+  <desc>Reference redraw on the September 2026 campus base. Red Senior Quad: F, H, G1-G7 and K12. Blue Freshman Quad: M, P and S. Black Football Field: J and N. Green Titan Plaza: A-E, K except K12, L, Bow Gym and Titan Gym. K12 has a destination highlight only; its exact path is not supplied. Colored corridors are transferred from the school PDF, not an independently verified navigation plan.</desc>
+  <defs>
+    <filter id="white-halo" x="-2%" y="-2%" width="104%" height="104%"><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0"/></filter>
+    <g id="corridors" transform="scale(1.237613751263903 1.238467552775606)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path id="red-h" data-zone="red" stroke="#d43f31" d="M299 504 Q304 531 327 545 Q365 560 443 528"><title>H passage to Senior Quad</title></path>
+    <path id="red-g" data-zone="red" stroke="#d43f31" d="M390 510 Q411 514 443 528"><title>G passage to Senior Quad</title></path>
+    <path id="red-f" data-zone="red" stroke="#d43f31" d="M325 610 L359 610 L359 554 Q402 544 443 528"><title>F passage to Senior Quad</title></path>
+    <path id="red-senior-quad" data-zone="red" stroke="#d43f31" d="M443 528 Q454 544 454 570 L454 594 Q460 601 485 600"><title>Senior Quad corridor continues between E and P on the current base</title></path>
+    <path id="blue-m" data-zone="blue" stroke="#245dda" d="M936 481 Q973 500 1017 542 L1060 562"><title>M passage to Freshman Quad</title></path>
+    <path id="blue-p" data-zone="blue" stroke="#245dda" d="M687 545 Q690 516 721 505 Q816 487 928 516 L1060 562"><title>P passage to Freshman Quad</title></path>
+    <path id="blue-s-east" data-zone="blue" stroke="#245dda" d="M1020 635 L1052 661"><title>East side of S on the school reference</title></path>
+    <path id="blue-s-south" data-zone="blue" stroke="#245dda" d="M781 677 Q813 711 859 724 Q937 741 1024 732 L1050 707"><title>South side of S and the bike racks on the school reference</title></path>
+    <path id="black-j-n" data-zone="black" stroke="#272c35" d="M380 250 L396 239 L650 239 L910 230 Q977 220 1010 226 L1056 233 Q1127 343 1202 456 Q1280 544 1360 580 Q1426 610 1508 613"><title>J and N corridor toward the football field</title></path>
+    <path id="green-k" data-zone="green" stroke="#16864a" d="M552 480 L578 495 L592 514 L592 640 L608 660 L637 687 L710 714 Q760 733 815 738 L1097 738 Q1129 738 1130 774 L1130 946 Q1134 970 1155 987 L1327 987"><title>K south passage to the three-canopy quad at Titan Plaza; excludes K12</title></path>
+    <path id="green-l" data-zone="green" stroke="#16864a" d="M736 463 L736 487 L696 511 L696 676 Q695 702 710 714"><title>L passage joining the Titan Plaza reference corridor</title></path>
+    <path id="green-a" data-zone="green" stroke="#16864a" d="M685 825 L715 826 Q766 785 815 738"><title>A passage joining the Titan Plaza reference corridor</title></path>
+    <path id="green-c-b" data-zone="green" stroke="#16864a" d="M408 778 Q418 805 416 850 Q416 879 447 881 L664 881 Q683 881 706 857 L788 784 Q809 760 815 738"><title>C passage around B and A toward the Titan Plaza corridor</title></path>
+    </g>
+  </defs>
+  <use href="#corridors" stroke-width="10" filter="url(#white-halo)"/>
+  <use href="#corridors" stroke-width="6"/>
+  <polygon id="k12-destination-only" points="726,451 726,501 759,501 759,451" fill="#d43f31" fill-opacity="0.10" stroke="#d43f31" stroke-width="4"><title>K12 goes to Senior Quad according to the October 22 notice. No exact path is drawn.</title></polygon>
+  <g transform="scale(1.237613751263903 1.238467552775606)" font-family="Arial, Helvetica, sans-serif">
+    <g id="black-corridor-label" fill="#272c35">
+      <rect x="648" y="193" width="285" height="32" rx="8" fill="white" stroke="#272c35" stroke-width="1.5"/>
+      <text x="790" y="216" text-anchor="middle" font-size="19" font-weight="700">J / N → Football Field</text>
+    </g>
+    <g id="senior-label" fill="#d43f31">
+      <circle cx="485" cy="600" r="14" stroke="white" stroke-width="3"/>
+      <text x="485" y="606" fill="white" font-size="18" font-weight="700" text-anchor="middle">1</text>
+      <text x="447" y="662" font-size="22" font-weight="700" stroke="white" stroke-width="6" paint-order="stroke">Senior Quad</text>
+    </g>
+    <g id="freshman-label" fill="#245dda">
+      <circle cx="1135" cy="604" r="14" stroke="white" stroke-width="3"/>
+      <text x="1135" y="610" fill="white" font-size="18" font-weight="700" text-anchor="middle">2</text>
+      <text x="1157" y="610" font-size="24" font-weight="700" stroke="white" stroke-width="6" paint-order="stroke">Freshman Quad</text>
+      <text x="1157" y="634" font-size="18" stroke="white" stroke-width="5" paint-order="stroke">M · P · S</text>
+    </g>
+    <g id="field-label" fill="#272c35">
+      <circle cx="1630" cy="443" r="14" stroke="white" stroke-width="3"/>
+      <text x="1630" y="449" fill="white" font-size="18" font-weight="700" text-anchor="middle">3</text>
+      <text x="1652" y="449" font-size="24" font-weight="700" stroke="white" stroke-width="6" paint-order="stroke">Football Field</text>
+      <text x="1652" y="473" font-size="18" stroke="white" stroke-width="5" paint-order="stroke">J · N</text>
+    </g>
+    <g id="titan-label" fill="#16864a">
+      <circle cx="1210" cy="1030" r="14" stroke="white" stroke-width="3"/>
+      <text x="1210" y="1036" fill="white" font-size="18" font-weight="700" text-anchor="middle">4</text>
+      <text x="1232" y="1036" font-size="24" font-weight="700" stroke="white" stroke-width="6" paint-order="stroke">Titan Plaza</text>
+      <text x="1232" y="1061" font-size="17" stroke="white" stroke-width="5" paint-order="stroke">K excludes K12</text>
+    </g>
+  </g>
+  <g id="zone-legend" font-family="Arial, Helvetica, sans-serif">
+    <rect x="175" y="1370" width="1040" height="170" rx="10" fill="white" stroke="#aeb3bb" stroke-width="1.5"/>
+    <text x="195" y="1397" font-size="20" font-weight="700" fill="#20252c">EVACUATION ZONES · SCHOOL NOTICE 22 OCT 2026</text>
+    <text x="195" y="1422" font-size="19" font-weight="600" fill="#d43f31">1 Senior Quad · F, H, G1-G7, K12*</text>
+    <text x="195" y="1446" font-size="19" font-weight="600" fill="#245dda">2 Freshman Quad · M, P, S</text>
+    <text x="195" y="1470" font-size="19" font-weight="600" fill="#272c35">3 Football Field · J, N</text>
+    <text x="195" y="1494" font-size="19" font-weight="600" fill="#16864a">4 Titan Plaza · A-E, K except K12, L, Bow Gym, Titan Gym</text>
+    <text x="195" y="1516" font-size="14.5" fill="#444">R. Lundell · Schoology 2026-10-22 · 2026-09-03 base · Reference redraw</text>
+    <text x="195" y="1533" font-size="14.5" fill="#444">K12*: destination updated by notice; exact path not supplied. Follow school staff directions.</text>
+  </g>
+</svg>

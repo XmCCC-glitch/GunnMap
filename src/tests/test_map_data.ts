@@ -89,6 +89,18 @@ test('unavailable routes cannot silently retain historical assignments', () => {
   assert.deepEqual(validate(value).errors, []);
 });
 
+test('four-zone reference uses the October school notice and preserves the K12 exception', () => {
+  const {diagram, routesAvailable} = evacuationOverview();
+  assert.equal(diagram.status, 'reference_redraw');
+  assert.equal(diagram.publishedOn, '2026-10-22');
+  assert.deepEqual(diagram.zones.map(zone => zone.name), ['Senior Quad', 'Freshman Quad', 'Football Field', 'Titan Plaza']);
+  assert.ok(diagram.zones[0].buildings.includes('K12'));
+  assert.ok(diagram.zones[3].buildings.includes('K except K12'));
+  assert.equal(routesAvailable, false, 'visual redraw does not verify room-level paths');
+  const reference = JSON.parse(readFileSync(join(ROOT, 'src/map/evacuation-reference-2026-10-22.json'), 'utf8'));
+  assert.equal(createHash('sha256').update(readFileSync(join(ROOT, reference.sourceFile))).digest('hex'), reference.sourceSha256);
+});
+
 test('unique IDs and CSV membership are enforced while duplicate room labels remain valid', () => {
   rejectsMutation(v => v.roomData.rooms.push(structuredClone(v.roomData.rooms[0])), /duplicate room ID R001/);
   rejectsMutation(v => v.csv += 'R001,A101,A,\n', /duplicate room ID R001/);

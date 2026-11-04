@@ -1,0 +1,6 @@
+{
+  "instructions": "Add self-contained, uncompressed GLB files under src/map/models/, then register them in models. Each loaded building/floor replaces its schematic solids while preserving search, room selection, routes and floor controls. A failed load retains the schematic fallback. No architectural model is bundled yet.",
+  "coordinates": "anchor uses the 2448 x 1584 base map; +Y is up; scale converts GLB units to map coordinate units. Floor elevation is applied separately so 2F can be exploded.",
+  "example": {"building": "P", "floor": 2, "file": "p-floor-2.glb", "anchor": [796, 710], "elevation": 6, "rotationYDegrees": 0, "scale": 1},
+  "models": []
+}

@@ -39,7 +39,6 @@ await Promise.all([
   copyFile(resolve(ROOT, "web/pwa-icon-192.png"), resolve(output, "pwa-icon-192.png")),
   copyFile(resolve(ROOT, "web/pwa-icon-512.png"), resolve(output, "pwa-icon-512.png")),
   copyFile(resolve(ROOT, "src/map/gunn_site_map.png"), resolve(output, "map.png")),
-  copyFile(resolve(ROOT, "src/map/gunn_site_map.png"), resolve(output, "evacuation-map.png")),
   writeFile(resolve(output, ".nojekyll"), ""),
 ]);
 

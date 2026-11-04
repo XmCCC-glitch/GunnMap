@@ -1,6 +1,9 @@
 import { readJson, ROOT } from './project.js';
 import { validateMapFiles } from './validate_map_data.js';
 import type { EvacuationReview } from './domain/evacuation-review.js';
+import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+import type { EvacuationDiagram, SchoolEvacuationReference } from './domain/evacuation-diagram.js';
 type Group = 'red' | 'blue' | 'green' | 'black';
 type Pixels = [number, number, number, number];
 type Assignment = [Group, string, Pixels];
@@ -44,11 +47,21 @@ const validationIssues = evacuationDataIssues();
 const routesAvailable = data.routesAvailable === true
   && data.review?.status === 'verified_school_plan'
   && validationIssues.length === 0;
+const reference = JSON.parse(readFileSync(resolve(ROOT, 'src/map/evacuation-reference-2026-10-22.json'), 'utf8')) as SchoolEvacuationReference;
+const diagram: EvacuationDiagram = {
+  publisher: reference.publisher,
+  publishedOn: reference.publishedOn,
+  sourceUrl: reference.sourceUrl,
+  status: reference.rendering.status,
+  note: reference.rendering.note,
+  zones: reference.areasFromWrittenNotice,
+};
 
 export function evacuationOverview() {
   return {
     provenance: data.provenance,
     review: data.review,
+    diagram,
     routesAvailable,
     groups: routesAvailable ? Object.fromEntries(Object.entries(data.groups).map(([key, group]) => [key, {
       ...group,
@@ -81,9 +94,7 @@ export function evacuationForRoom(room: {label?:string; building?:string}): Evac
   if (!routesAvailable) {
     return {status:'unconfirmed',group:null,color:null,short_destination:null,reference_label:null,focus:null,
       destination:'Assembly area not confirmed for this room',
-      note: validationIssues.length
-        ? 'Evacuation plan verification needs review. No assembly assignment can be confirmed. Follow current school staff directions.'
-        : 'The September 3, 2026 school site map does not show evacuation routes or assembly points. A current school evacuation plan is awaiting verification. Follow current school staff directions.'};
+      note:'The school notice lists assembly zones. Exact paths on this redrawn campus map have not been confirmed. Follow current school staff directions.'};
   }
   const canonical = (room.label ?? '').trim().toUpperCase().replace(/[\s-]+/g,'');
   const building = (room.building ?? '').trim().toUpperCase();

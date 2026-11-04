@@ -1,0 +1,282 @@
+{
+  "description": "Presentation registration on the 2448 x 1584 September 2026 base. Heights and floor spacing are schematic. Printed N and P second-floor insets are translated onto their ground footprints for 3D display only. Both printed insets are removed from the 3D ground texture; original map pixels and canonical room coordinates remain unchanged.",
+  "landmarks": [
+    {
+      "id": "senior-quad",
+      "label": "Senior Quad",
+      "point": [
+        600,
+        743
+      ],
+      "color": "#d43f31",
+      "detail": "Between E and P · F, H, G1–G7, K12"
+    },
+    {
+      "id": "freshman-quad",
+      "label": "Freshman Quad",
+      "point": [
+        1405,
+        748
+      ],
+      "color": "#245dda",
+      "detail": "M, P, S"
+    },
+    {
+      "id": "football-field",
+      "label": "Football Field",
+      "point": [
+        2017,
+        620
+      ],
+      "color": "#272c35",
+      "detail": "J / N → Football Field"
+    },
+    {
+      "id": "titan-plaza",
+      "label": "Titan Plaza",
+      "point": [
+        1697,
+        1270
+      ],
+      "color": "#16864a",
+      "detail": "Three-canopy quad · A–E, K except K12, L, gyms"
+    }
+  ],
+  "additionalBuildings": [
+    {
+      "id": "TG",
+      "label": "Titan Gym",
+      "polygon": [
+        [
+          1802,
+          1147
+        ],
+        [
+          1991,
+          1155
+        ],
+        [
+          1991,
+          1298
+        ],
+        [
+          1802,
+          1286
+        ]
+      ]
+    }
+  ],
+  "pool": [
+    [
+      1760,
+      969
+    ],
+    [
+      1903,
+      969
+    ],
+    [
+      1903,
+      1056
+    ],
+    [
+      1760,
+      1056
+    ]
+  ],
+  "canopies": [
+    [
+      [
+        1668,
+        1202
+      ],
+      [
+        1699,
+        1180
+      ],
+      [
+        1702,
+        1224
+      ]
+    ],
+    [
+      [
+        1699,
+        1180
+      ],
+      [
+        1733,
+        1205
+      ],
+      [
+        1702,
+        1224
+      ]
+    ],
+    [
+      [
+        1668,
+        1202
+      ],
+      [
+        1702,
+        1224
+      ],
+      [
+        1671,
+        1241
+      ]
+    ]
+  ],
+  "upperFloorRegistrations": [
+    {
+      "building": "N",
+      "floor": 2,
+      "translate": [
+        -250,
+        55
+      ]
+    },
+    {
+      "building": "P",
+      "floor": 2,
+      "translate": [
+        130,
+        -7
+      ]
+    }
+  ],
+  "printedInsetMasks": [
+    [
+      1437,
+      205,
+      1740,
+      624
+    ],
+    [
+      599,
+      610,
+      741,
+      823
+    ]
+  ],
+  "groundBuildingTextMasks": [
+    {
+      "label": "J-BLDG",
+      "box": [
+        327,
+        295,
+        402,
+        320
+      ]
+    },
+    {
+      "label": "H-BLDG",
+      "box": [
+        190,
+        494,
+        275,
+        525
+      ]
+    },
+    {
+      "label": "G-BLDG",
+      "box": [
+        398,
+        486,
+        481,
+        515
+      ]
+    },
+    {
+      "label": "F-BLDG",
+      "box": [
+        319,
+        643,
+        401,
+        674
+      ]
+    },
+    {
+      "label": "E-BLDG",
+      "box": [
+        469,
+        673,
+        546,
+        706
+      ]
+    },
+    {
+      "label": "C-BLDG",
+      "box": [
+        400,
+        791,
+        486,
+        826
+      ]
+    },
+    {
+      "label": "D-BLDG",
+      "box": [
+        211,
+        864,
+        291,
+        899
+      ]
+    },
+    {
+      "label": "B-BLDG",
+      "box": [
+        503,
+        863,
+        585,
+        898
+      ]
+    },
+    {
+      "label": "A-BLDG",
+      "box": [
+        670,
+        881,
+        758,
+        915
+      ]
+    },
+    {
+      "label": "N-BLDG",
+      "box": [
+        1247,
+        444,
+        1324,
+        476
+      ]
+    },
+    {
+      "label": "P-BLDG",
+      "box": [
+        743,
+        792,
+        822,
+        826
+      ]
+    },
+    {
+      "label": "Pool House",
+      "box": [
+        1760,
+        1093,
+        1906,
+        1125
+      ]
+    },
+    {
+      "label": "TG128 / TG131",
+      "box": [
+        2003,
+        1127,
+        2120,
+        1156
+      ]
+    }
+  ]
+}
