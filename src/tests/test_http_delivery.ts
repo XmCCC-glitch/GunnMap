@@ -41,7 +41,7 @@ async function withApp(run: (base: string, dir: string) => Promise<void>, option
 
 test('public routes revalidate unchanged bytes and private errors stay uncached', async () => {
   await withApp(async base => {
-    for (const path of ['/', '/evacuation', '/evacuation/', '/find-room', '/generate-map/', '/main.js', '/ui.css', '/style.css', '/map.png', '/evacuation-map.png', '/manifest.webmanifest', '/assets/campus-map.svg', '/api/rooms', '/api/offline-rooms', '/api/evacuation-data']) {
+    for (const path of ['/', '/evacuation', '/evacuation/', '/find-room', '/generate-map/', '/main.js', '/ui.css', '/style.css', '/map.png', '/evacuation-map.png', '/campus-ground.webp', '/manifest.webmanifest', '/assets/campus-map.svg', '/api/rooms', '/api/offline-rooms', '/api/evacuation-data']) {
       const first = await request(base + path);
       assert.equal(first.status, 200, path);
       assert.equal(first.headers['cache-control'], 'no-cache', path);

@@ -31,6 +31,7 @@ const { SchedulePage } = await import("../../web/src/pages/SchedulePage.js");
 const { RENDER_TIMEOUT_MS } = await import("../../web/src/features/schedule/render-request.js");
 const { ToastProvider } = await import("../../web/src/shared/toast.js");
 const storage = await import("../../web/src/features/schedule/schedule-storage.js");
+const { generatedSchedule } = await import("../../web/src/features/schedule/generated-schedule.js");
 
 const currentRooms = inventory.map(room => ({ ...room, floor: room.floor ?? 1, aliases: room.aliases ?? [] }));
 const MAP_REVISION = "test-map-current";
@@ -237,6 +238,28 @@ test("real React rows resolve merged K5 and the remaining K6, and focus invalid 
     assert.equal(h.requests[0][0].building, "N");
     assert.equal(h.requests[0][1].building, "D");
     assert.ok(h.get(".generated-map-result"));
+  } finally { await h.close(); }
+});
+
+test("manual generation keeps repeated rooms and upstairs classrooms in the 3D snapshot and invalidates them after edits", async () => {
+  const h = await harness();
+  try {
+    await h.input("H3");
+    await h.input("N214", 2);
+    await h.input("H3", 3);
+    await h.input("P233", 4);
+    await h.submit();
+    const entries = generatedSchedule(sessionStorage.getItem(storage.GENERATED_MAP_SESSION_KEY) || "", MAP_REVISION);
+    assert.deepEqual(entries.map(entry => entry.name), ["P1", "P2", "P3", "P4"]);
+    assert.equal(entries[0].roomId, entries[2].roomId);
+    assert.equal(entries[3].roomId, inventory.find(room => room.label === "P233")!.id);
+    assert.ok(h.get('.generated-map-result .campus3d'));
+    assert.match(h.get('.campus3d-schedule').textContent!, /N214/);
+    assert.match(h.get('.campus3d-schedule').textContent!, /P233/);
+    const source = sessionStorage.getItem(storage.GENERATED_MAP_SESSION_KEY)!;
+    await h.input("H4");
+    assert.equal(document.querySelector('.generated-map-result'), null);
+    assert.deepEqual(generatedSchedule(source, MAP_REVISION), []);
   } finally { await h.close(); }
 });
 

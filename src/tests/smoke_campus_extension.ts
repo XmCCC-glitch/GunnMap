@@ -123,9 +123,9 @@ try {
   assert.doesNotMatch(JSON.stringify(saved), /personID|rosterID|structureID|Not exported|987654/);
   assert.deepEqual((saved as { saved: { data: { terms: string[] } } }).saved.data.terms, ["S1", "S2"]);
   await page.getByRole("button", { name: "Generate Map", exact: false }).click();
-  await page.locator(".generated-map-result img").first().waitFor({ timeout: 30000 });
+  await page.locator(".generated-map-result .campus3d-schedule").getByRole("button", {name: "Locate P2, N214, 2F", exact: true}).waitFor({ timeout: 30000 });
   await page.screenshot({ path: join(output, "campus-extension-connected.png"), fullPage: true });
-  console.log("PASS: official-page import, local projection, annual data, and static map generation");
+  console.log("PASS: official-page import, local projection, annual data, and 3D schedule generation");
 
   const beforeRestart = requests.length;
   await context.close();
@@ -200,9 +200,11 @@ try {
     await manual.getByText("Import into GunnWatt", { exact: true }).waitFor();
     await manual.locator("#period-1-room").fill("M3");
     await manual.getByRole("button", { name: "Generate Map", exact: false }).click();
-    await manual.locator(".generated-map-result img").first().waitFor({ timeout: 30000 });
+    await manual.locator(".generated-map-result .campus3d-schedule").getByRole("button", {name: "Locate P1, M3, 1F", exact: true}).waitFor({ timeout: 30000 });
+    await manual.locator(".generated-map-result .generated-map-actions").getByRole("button", {name: "2D map", exact: true}).click();
+    await manual.locator(".generated-map-result img").first().waitFor();
     await manual.screenshot({ path: join(output, "campus-extension-manual-mobile.png"), fullPage: true });
-    console.log("PASS: disconnected manual schedule and narrow layout still generate a map");
+    console.log("PASS: disconnected manual schedule and narrow layout generate matching 3D and 2D maps");
 
     const bookmarklet = await manual.locator(".campus-bookmark-button").getAttribute("href");
     assert.ok(bookmarklet);

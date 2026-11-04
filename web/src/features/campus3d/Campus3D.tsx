@@ -1,14 +1,17 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import roomData from '../../../../src/data/room_regions.json';
-import buildingData from '../../../../src/data/building_regions.json';
-import layoutData from '../../../../src/map/campus-3d-layout.json';
+import roomData from '../../../../src/data/room_regions.json' with {type: "json"};
+import buildingData from '../../../../src/data/building_regions.json' with {type: "json"};
+import layoutData from '../../../../src/map/campus-3d-layout.json' with {type: "json"};
 import { campusPlaces, searchCampusPlaces, type CampusLayout, type CampusPlace, type CampusRoom, type FloorMode, type MapPoint } from '../../../../src/domain/campus-model.js';
 import type { CampusScene } from './campus-scene.js';
+import type { CampusScheduleEntry } from '../../../../src/domain/campus-schedule.js';
 
 const layout = layoutData as CampusLayout;
 const places = campusPlaces(roomData.rooms as CampusRoom[], buildingData.regions as unknown as Record<string, {polygons: MapPoint[][]; aliases?: string[]}>, layout);
 
-export function Campus3D({focusRoomId, onOpen2D}: {focusRoomId?: string; onOpen2D: () => void}) {
+const emptySchedule: CampusScheduleEntry[] = [];
+
+export function Campus3D({focusRoomId, onOpen2D, mode = 'evacuation', schedule = emptySchedule}: {focusRoomId?: string; onOpen2D: () => void; mode?: 'evacuation' | 'schedule'; schedule?: CampusScheduleEntry[]}) {
   const host = useRef<HTMLDivElement>(null);
   const scene = useRef<CampusScene | null>(null);
   const selectCallback = useRef<(place: CampusPlace) => void>(()=>{});
@@ -33,13 +36,14 @@ export function Campus3D({focusRoomId, onOpen2D}: {focusRoomId?: string; onOpen2
   selectCallback.current=selectPlace;
   useEffect(()=>{
     let current=true;
+    setReady(false);setError('');
     void import('./campus-scene.js').then(({createCampusScene})=>{
       if(!current||!host.current)return;
-      scene.current=createCampusScene(host.current,places,layout,place=>selectCallback.current(place),setModelMessage);
+      scene.current=createCampusScene(host.current,places,layout,place=>selectCallback.current(place),setModelMessage,{evacuation:mode==='evacuation',schedule});
       setReady(true);
-    }).catch(()=>{if(current)setError('3D could not start in this browser. Open the 2D map to view the same reference corridors.');});
+    }).catch(()=>{if(current)setError('3D could not start in this browser. Open the 2D map to view the campus.');});
     return ()=>{current=false;scene.current?.dispose();scene.current=null;};
-  },[]);
+  },[mode,schedule]);
   useEffect(()=>{scene.current?.setLayers(floor,exploded);},[floor,exploded,ready]);
   useEffect(()=>{if(selected&&ready)scene.current?.select(selected);},[selected,selectionVersion,ready]);
   useEffect(()=>{
@@ -94,11 +98,19 @@ export function Campus3D({focusRoomId, onOpen2D}: {focusRoomId?: string; onOpen2
       </div>}
     </div>
     <div className="campus3d-footer">
-      <div className="campus3d-zones" aria-label="Locate assembly areas">
+      {mode === 'evacuation' && <div className="campus3d-zones" aria-label="Locate assembly areas">
         {places.filter(place=>place.kind==='zone').map((zone,index)=><button key={zone.id} type="button" onClick={()=>selectPlace(zone)} disabled={!ready}><i style={{backgroundColor:zone.color}}/>{index+1}. {zone.label}</button>)}
-      </div>
+      </div>}
+      {mode === 'schedule' && <div className="campus3d-schedule" aria-label="Your schedule rooms in 3D">
+        {schedule.map((entry,index) => {
+          const room = places.find(place => place.id === entry.roomId);
+          return room && <button key={`${entry.name}-${index}`} type="button" disabled={!ready} aria-label={`Locate ${entry.name}, ${room.label}, ${room.floor}F`} onClick={() => selectPlace(room)}>
+            <i style={{backgroundColor:entry.color}}/><strong>{entry.name}</strong><span>{room.label}</span><small>{room.floor}F</small>
+          </button>;
+        })}
+      </div>}
       <p className="campus3d-help">Drag to orbit · Right-drag / two fingers to pan · Scroll / pinch to zoom</p>
-      <p className="campus3d-note">Schematic floor heights. N and P 2F are registered above their ground floors. Reference corridors; follow school staff directions.</p>
+      <p className="campus3d-note">Schematic floor heights. N and P 2F are registered above their ground floors. {mode === 'evacuation' ? 'Reference corridors; follow school staff directions.' : 'Period colors mark your classrooms. Repeated rooms show every period color. Select a room or a whole building to focus.'}</p>
       {modelMessage&&<p role="status">{modelMessage}</p>}
       {searchMessage&&<p role="status">{searchMessage}</p>}
     </div>

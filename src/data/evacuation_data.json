@@ -19,16 +19,15 @@
   "whole": {},
   "review": {
     "status": "pending_school_plan",
-    "checkedOn": "2026-10-03",
+    "checkedOn": "2026-11-04",
     "checkedBy": "GunnMap repository audit",
-    "mapRevision": "c9ae1f0533ede84860206db3b31a65444c9e87955fcaa24f2a09dda5b08174e7",
-    "inventorySha256": "b41052322af1244b49f40d4fbbd5b5aef7783b1560947633bf43013d597b7f1d",
+    "mapRevision": "b7cf0cd99f8f2e8d7887cd6eff545b06b02e4bfbb7595d2db01bfb8107561598",
+    "inventorySha256": "fe8948359a0eee0c2b18399e030d698b121cd5dd28432221efa5de1b7e0ce93f",
     "verifiedBy": null,
-    "note": "Reviewed the September 3, 2026 campus site map and selectable room inventory. The available site map contains no evacuation routes or assembly areas; no current school-issued evacuation plan has been supplied for verification.",
+    "note": "Reviewed the September 3, 2026 campus map, the restored P second floor inventory, and the October 22 school notice. Broad assembly zones are recorded separately as a reference redraw. Exact redrawn paths and room-level assignments remain unconfirmed.",
     "missingEvidence": [
-      "A current school-issued evacuation plan with its original filename, revision date, and source image.",
-      "Confirmation by school staff that the plan applies to this campus map and room inventory.",
-      "Verified room-to-assembly assignments and reference coordinates for the current layout."
+      "School confirmation that the October 22 notice and its attachment apply to the current campus layout and room inventory.",
+      "Verified room-to-assembly assignments and exact paths on the redrawn current campus map."
     ]
   }
 }

@@ -695,3 +695,8 @@ dialog.evacuation-map-dialog:not([open]) { display: none; }
   .campus-label-building { font-size:12px !important; min-width:25px; min-height:25px; padding:4px 6px; }
 }
 .campus-floor-label { background:#386b83; border:2px solid #fff; color:white; font-size:13px!important; }
+.campus-label-schedule { border:3px solid var(--period-color); color:#263b46; background:#fff; font-weight:800; }
+.campus3d-schedule { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:12px; }
+.campus3d-schedule button { display:flex; align-items:center; gap:7px; padding:8px 10px; border:1px solid #d0dce3; border-radius:8px; color:#243644; background:#fff; font-size:13px; }
+.campus3d-schedule i { width:12px; height:12px; border-radius:3px; }
+.campus3d-schedule small { color:#657986; }

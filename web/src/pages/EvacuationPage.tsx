@@ -117,7 +117,7 @@ export function EvacuationPage() {
             <div className="map-links">
               <a
                 className="download-link"
-                href="/evacuation-map.png"
+                href={siteUrl("/evacuation-map.png")}
                 download="gunn-evacuation-zones-2026.png"
                 onClick={event => {
                   if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
@@ -324,7 +324,7 @@ export function EvacuationPage() {
             <img
               ref={viewerImage}
               src={siteUrl("/evacuation-map.webp")}
-              alt="Gunn school site map dated September 3, 2026, without evacuation routes."
+              alt="Gunn 2026 campus with four school-reference evacuation zones; exact redrawn paths are unconfirmed."
             />
             {markerEntries.length > 0 && (
               <span

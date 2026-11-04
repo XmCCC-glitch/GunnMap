@@ -4,7 +4,7 @@ GunnMap is an unofficial campus map for Henry M. Gunn High School. Enter a seven
 
 The map uses the [September 3, 2026 district site map](https://resources.finalsite.net/images/v1788460107/pausdorg/fjembaqy0v2pmychgxlp/UpdatedGunncampusMap9-3-26.pdf). **It is not an evacuation plan:** routes and assembly assignments have not been verified. Follow school staff during an emergency.
 
-**[Try the live site](https://xmccc-glitch.github.io/GunnMap/)** · The live GitHub Pages site is built from the separate `github-page-10/6` branch. It supports schedule maps and room search; changes on `main`, including whole-building search, do not appear there until that branch is updated.
+**[Try the live site](https://xmccc-glitch.github.io/GunnMap/)** · The live GitHub Pages site is built from the separate `github-page-10/6` branch. Both branches support the layered 3D campus, classroom and whole-building selection, manual schedules, and install-free Campus bookmark imports.
 
 | Generated schedule map | Whole-building search on `main` |
 | --- | --- |
@@ -32,11 +32,11 @@ The server binds to `127.0.0.1` by default. `npm run dev` builds the browser app
 
 ## Using the app
 
-**Schedule Map** recognizes room labels and aliases despite differences in case, spaces, Unicode hyphens, or full-width characters. A recognized room selects its building. If a label has multiple matches, choose the intended location. **Generate Map** places the PNG below the editor, where you can zoom, download it, or save one personal map offline. Older `/generate-map` image links remain available.
+**Schedule Map** recognizes room labels and aliases despite differences in case, spaces, Unicode hyphens, or full-width characters. A recognized room selects its building. If a label has multiple matches, choose the intended location. **Generate Map** opens a layered 3D preview below the editor. Period colors mark classrooms; repeated rooms show multiple color strips. Click a period to locate it, orbit freely, and separate or filter floors, including N and P upstairs. Switch to **2D map** for the original image, download its PNG, or save one personal image offline in the Node version. Older `/generate-map` image links remain available; regenerate older images to add their 3D schedule highlights.
 
 **Find a Room** shows the map before a search. A room result includes its building, floor, and evacuation status; a building result highlights its full area. The building outlines include some approximate boundaries where the source map has no clear dividing line.
 
-**Evacuation Status** displays the district site map and, if you have saved a schedule, markers for its classrooms. Those markers do not identify evacuation destinations. See [EVACUATION_REVIEW.md](EVACUATION_REVIEW.md) for the verification requirements.
+**Evacuation Zones** shows four reference zones from the October 22 school notice on the current campus base. Senior Quad is between E and P; K12 is included in that zone without inventing a path. Reference corridors are 3D solids, with a matching 2D PNG. Exact redrawn paths and room assignments remain unconfirmed. See [EVACUATION_REVIEW.md](EVACUATION_REVIEW.md) for verification requirements. Self-contained building models can be registered in `src/map/campus-building-models.json`; no architectural models are bundled yet.
 
 Drafts and templates are stored in browser cookies on this device; GunnMap has no account or cloud schedule database. A share link carries schedule data in its URL fragment. Older saved room selections must be reviewed when the map or inventory changes.
 

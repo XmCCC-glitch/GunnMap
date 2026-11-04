@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { GENERATED_MAP_SESSION_KEY } from "../features/schedule/schedule-storage.js";
 import { usePanzoom } from "../features/maps/usePanzoom.js";
@@ -7,6 +7,8 @@ import { GENERATED_IMAGE } from "../../offline/policy.js";
 import { loadRoomDirectory } from "../features/rooms/room-api.js";
 import { useToast } from "../shared/toast.js";
 import { isPages } from "../features/pages/site-data.js";
+import { Campus3D } from "../features/campus3d/Campus3D.js";
+import { generatedSchedule } from "../features/schedule/generated-schedule.js";
 
 const pagesImagePattern = /^data:image\/png;base64,[A-Za-z0-9+/=]+$/;
 const isValidImage = (value: string) => GENERATED_IMAGE.test(value)
@@ -35,6 +37,7 @@ export function GeneratedMapPanel({ requestedImage = "", embedded = false }: { r
   const [currentRevision, setCurrentRevision] = useState("");
   const [offlineMessage, setOfflineMessage] = useState("");
   const [saving, setSaving] = useState(false);
+  const [viewMode, setViewMode] = useState<'3d' | '2d'>('3d');
   const stage = useRef<HTMLDivElement>(null);
   const art = useRef<HTMLDivElement>(null);
   const image = useRef<HTMLImageElement>(null);
@@ -42,6 +45,7 @@ export function GeneratedMapPanel({ requestedImage = "", embedded = false }: { r
   const imagePath = savedImagePath();
   const invalidQueryImage = Boolean(requestedImage && !validQueryImage);
   const source = invalidQueryImage ? "" : requestedImage || (embedded ? "" : imagePath || offlinePath);
+  const schedule = useMemo(() => generatedSchedule(source, currentRevision), [source, currentRevision]);
 
   useEffect(() => {
     let current = true;
@@ -56,7 +60,7 @@ export function GeneratedMapPanel({ requestedImage = "", embedded = false }: { r
         if (current) showToast("The saved offline map could not be checked.");
       });
     const controller = new AbortController();
-    if (!isPages) void loadRoomDirectory(controller.signal)
+    void loadRoomDirectory(controller.signal)
       .then(data => {
         if (current) setCurrentRevision(data.map_revision);
       })
@@ -93,7 +97,7 @@ export function GeneratedMapPanel({ requestedImage = "", embedded = false }: { r
   }, [source, offlineInfo, showToast]);
 
   const controls = usePanzoom(stage, art, image, {
-    active: Boolean(source) && !failed,
+    active: Boolean(source) && !failed && viewMode === '2d',
     fit: true,
     sourceKey: source,
   });
@@ -133,6 +137,8 @@ export function GeneratedMapPanel({ requestedImage = "", embedded = false }: { r
           </div>
           {source && !failed && (
             <div className="generated-map-actions">
+              <button className="download-link" type="button" aria-pressed={viewMode === '3d'} onClick={() => setViewMode('3d')}>3D map</button>
+              <button className="download-link" type="button" aria-pressed={viewMode === '2d'} onClick={() => setViewMode('2d')}>2D map</button>
               <a
                 className="download-link"
                 href={source}
@@ -159,6 +165,10 @@ export function GeneratedMapPanel({ requestedImage = "", embedded = false }: { r
           {(!metadata?.mapRevision || !currentRevision || metadata.mapRevision !== currentRevision) && <Link className="download-link" to="/">Review schedule and regenerate</Link>}
         </div>}
         {source && !failed ? <>
+          {viewMode === '3d' ? <>
+            <Campus3D mode="schedule" schedule={schedule} onOpen2D={() => setViewMode('2d')} />
+            {currentRevision && !schedule.length && <p className="map-help">This saved image has no matching 3D schedule snapshot. Open the 2D map to see its original highlights, or regenerate your schedule.</p>}
+          </> : <>
           <div className="map-controls" role="group" aria-label="Map zoom">
             <button type="button" className="download-link" onClick={controls.zoomOut} aria-label="Zoom out">−</button>
             <button type="button" className="download-link" onClick={controls.zoomIn} aria-label="Zoom in">+</button>
@@ -184,6 +194,7 @@ export function GeneratedMapPanel({ requestedImage = "", embedded = false }: { r
               </div>
             </div>
           </div>
+          </>}
         </> : (
           <div className="generated-map-empty">
             <p>{invalidQueryImage

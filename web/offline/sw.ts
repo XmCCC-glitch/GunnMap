@@ -267,11 +267,6 @@ async function handle(request: Request, event: FetchEvent): Promise<Response> {
     catch { return offlineLookup(url); }
   }
   const cache = await caches.open(publicCache);
-  // Retain old links without keeping a second byte-identical map in each release.
-  if (url.pathname === '/evacuation-map.webp' && !url.search) {
-    const map = await cache.match('/map.webp');
-    if (map) return map;
-  }
   if (request.mode === 'navigate' && appRoute(url.pathname)) {
     // Serve a shell and scripts from the same build until an update is activated.
     const shell = await cache.match('/');

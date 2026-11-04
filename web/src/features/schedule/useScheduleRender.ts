@@ -7,6 +7,7 @@ import { periodRoomState } from "./room-validation.js";
 import { runRenderRequest } from "./render-request.js";
 import type { Period } from "./types.js";
 import { isPages } from "../pages/site-data.js";
+import { forgetGeneratedSchedule, rememberGeneratedSchedule } from "./generated-schedule.js";
 
 interface RenderOptions {
   visibleNumbers?: number[];
@@ -22,6 +23,7 @@ interface ActiveRender {
 }
 
 function removeGeneratedMap() {
+  forgetGeneratedSchedule();
   try {
     sessionStorage.removeItem(GENERATED_MAP_SESSION_KEY);
   } catch {
@@ -133,6 +135,13 @@ export function useScheduleRender(showToast: (message: string) => void) {
         await decodeRenderedImage(imageUrl, signal);
         if (requestRevision !== revision.current) return false;
         if (isPages && imageUrl.length >= 8_000_000) throw new Error("The generated map is too large for this browser. Try fewer rooms.");
+        rememberGeneratedSchedule(imageUrl, options.mapRevision ?? "", [
+          ...normalized.flatMap((period, index) => period.room ? [{
+            roomId: findRoomMatches(rooms, period.room, period.building)[0].id,
+            name: `P${index + 1}`, color: period.color,
+          }] : []),
+          ...extras.map(extra => ({roomId: extra.roomId, name: extra.name, color: extra.color})),
+        ]);
         try {
           sessionStorage.setItem(GENERATED_MAP_SESSION_KEY, imageUrl);
         } catch {

@@ -43,6 +43,7 @@ function defaultNetwork(request: Request): Promise<Response> {
   }
   if (url.pathname === '/api/render') return Promise.resolve(Response.json({ image_url: imagePath }));
   if (url.pathname.endsWith('.png')) return Promise.resolve(new Response(png, { headers: { 'Content-Type': 'image/png' } }));
+  if (url.pathname === '/evacuation-map.webp') return Promise.resolve(new Response('evacuation zones', {headers: {'Content-Type': 'image/webp'}}));
   if (url.pathname.endsWith('.webp')) return Promise.resolve(new Response('compressed map', { headers: { 'Content-Type': 'image/webp' } }));
   return Promise.resolve(new Response(`public asset: ${url.pathname}`));
 }
@@ -186,7 +187,7 @@ test('worker installation caches public resources and activation preserves perso
   assert.equal(h.skips, 0, 'new versions must wait for the user to activate them');
   assert.ok(h.networkRequests.some(request => new URL(request.url).pathname === '/api/offline-rooms'));
   assert.equal(h.networkRequests.filter(request => new URL(request.url).pathname === '/map.webp').length, 1);
-  assert.ok(!h.networkRequests.some(request => new URL(request.url).pathname === '/evacuation-map.webp'));
+  assert.equal(h.networkRequests.filter(request => new URL(request.url).pathname === '/evacuation-map.webp').length, 1);
   for (const request of h.networkRequests) {
     assert.equal(request.method, 'GET');
     assert.equal(request.credentials, 'omit');
@@ -248,7 +249,7 @@ test('offline navigation, public assets and room lookup preserve geometry and ev
   }
   assert.deepEqual(await (await h.fetch('/api/offline-rooms')).json(), directory);
   assert.equal(await (await h.fetch('/map.webp')).text(), 'compressed map');
-  assert.equal(await (await h.fetch('/evacuation-map.webp')).text(), 'compressed map');
+  assert.equal(await (await h.fetch('/evacuation-map.webp')).text(), 'evacuation zones');
   for (const query of ['n—214', 'Ｎ－２１４', 'R 148', 'library', 'K6', 'E01', 'unknown']) {
     const response = await h.fetch(`/api/room-lookup?q=${encodeURIComponent(query)}`);
     assert.equal(response.status, 200, query);
@@ -391,8 +392,8 @@ test('upgrades reuse unchanged maps and scripts but download changed resources a
   await h.lifecycle('activate');
   const cache = await h.publicCache();
   assert.equal(await (await cache.match('/map.webp'))?.text(), 'compressed map');
-  assert.equal(await cache.match('/evacuation-map.webp'), undefined, 'the alias must not duplicate the cached map');
-  assert.equal(await (await h.fetch('/evacuation-map.webp')).text(), 'compressed map');
+  assert.equal(await (await cache.match('/evacuation-map.webp'))?.text(), 'evacuation zones', 'reference artwork has its own revision and cache entry');
+  assert.equal(await (await h.fetch('/evacuation-map.webp')).text(), 'evacuation zones');
   assert.deepEqual(await (await cache.match('/api/offline-rooms'))?.json(), directory);
   assert.notEqual(await (await cache.match('/main.js'))?.text(), 'old script');
   assert.ok(await cache.match(PUBLIC_MANIFEST_KEY), 'only a completed release gets reuse metadata');

@@ -3,10 +3,12 @@ import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { SVGLoader } from 'three/addons/loaders/SVGLoader.js';
 import overlay from '../../../../src/map/evacuation-zones-overlay.svg?raw';
 import { buildingFocusPlace, campusSelectionTarget, floorElevation, placeVisible, type CampusLayout, type CampusPlace, type FloorMode, type MapPoint } from '../../../../src/domain/campus-model.js';
-import modelConfig from '../../../../src/map/campus-building-models.json';
+import modelConfig from '../../../../src/map/campus-building-models.json' with {type: "json"};
 import { validateBuildingModels, validateSelfContainedGlb, type BuildingModelConfig } from '../../../../src/domain/campus-model-assets.js';
 import { routeRibbonGeometry } from './route-ribbon.js';
 import {createSelectionHighlighter} from './selection-highlight.js';
+import { scheduleRoomStrips, type CampusScheduleEntry } from '../../../../src/domain/campus-schedule.js';
+import { siteUrl } from '../pages/site-data.js';
 
 export interface CampusScene {
   setLayers(floor: FloorMode, exploded: boolean): void;
@@ -30,7 +32,9 @@ function disposeObject(root: THREE.Object3D) {
 }
 
 /** Schematic floor solids; canonical room coordinates and IDs stay unchanged. */
-export function createCampusScene(host: HTMLElement, places: CampusPlace[], layout: CampusLayout, onSelect: (place: CampusPlace) => void, onModelError: (message:string)=>void = ()=>{}): CampusScene {
+export function createCampusScene(host: HTMLElement, places: CampusPlace[], layout: CampusLayout, onSelect: (place: CampusPlace) => void, onModelError: (message:string)=>void = ()=>{}, options: {evacuation?: boolean; schedule?: CampusScheduleEntry[]} = {}): CampusScene {
+  const showEvacuation = options.evacuation !== false;
+  const schedule = options.schedule ?? [];
   const renderer = new THREE.WebGLRenderer({antialias: true, alpha: false});
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
   renderer.outputColorSpace = THREE.SRGBColorSpace;
@@ -95,7 +99,7 @@ export function createCampusScene(host: HTMLElement, places: CampusPlace[], layo
   ground.rotation.x = -Math.PI / 2;
   ground.position.y = -2;
   scene.add(ground);
-  const groundTexture = new THREE.TextureLoader().load('/campus-ground.webp', texture => {
+  const groundTexture = new THREE.TextureLoader().load(siteUrl('/campus-ground.webp'), texture => {
     if (disposed) {texture.dispose(); return;}
     texture.colorSpace = THREE.SRGBColorSpace;
     texture.anisotropy = Math.min(8, renderer.capabilities.getMaxAnisotropy());
@@ -111,9 +115,14 @@ export function createCampusScene(host: HTMLElement, places: CampusPlace[], layo
     }
   }
   for (const room of places.filter(p => p.kind === 'room')) {
+    const colors = schedule.filter(entry => entry.roomId === room.id).map(entry => entry.color);
     for (const polygon of room.polygons) {
-      const mesh=solid(polygon, 25, room.floor === 2 ? '#86b4c9' : '#b4ced5', '#f3f1e8', buildingGroup(room.building!,room.floor), 7, room);
-      selectionHighlight.register(room.id,mesh);
+      const parts = colors.length ? scheduleRoomStrips(polygon, colors) : [{polygon, color: room.floor === 2 ? '#86b4c9' : '#b4ced5'}];
+      for (const part of parts) {
+        const side = colors.length ? new THREE.Color(part.color).multiplyScalar(0.8).getStyle() : '#f3f1e8';
+        const mesh = solid(part.polygon, 25, part.color, side, buildingGroup(room.building!,room.floor), 7, room);
+        selectionHighlight.register(room.id, mesh);
+      }
     }
   }
   // Each upper plate uses its physical footprint, never a printed inset.
@@ -128,7 +137,7 @@ export function createCampusScene(host: HTMLElement, places: CampusPlace[], layo
     return Promise.all(models.map(async asset=>{
       const controller=new AbortController();modelRequests.push(controller);
       try {
-        const response=await fetch(`/models/${asset.file}`,{credentials:'omit',signal:controller.signal});
+        const response=await fetch(siteUrl(`/models/${asset.file}`),{credentials:'omit',signal:controller.signal});
         if(!response.ok)throw new Error('Building model unavailable');
         const bytes=await response.arrayBuffer();validateSelfContainedGlb(new Uint8Array(bytes));
         const {scene:model}=await loader.parseAsync(bytes,'');
@@ -152,6 +161,7 @@ export function createCampusScene(host: HTMLElement, places: CampusPlace[], layo
     const post = new THREE.Mesh(new THREE.CylinderGeometry(1.3,1.3,24,6), new THREE.MeshStandardMaterial({color: '#89959a'})); post.position.copy(center); scene.add(post);
   }
   // Parse the same corridor paths and transform as the downloadable 2D map.
+  if (showEvacuation) {
   const svgDocument = new DOMParser().parseFromString(overlay, 'image/svg+xml');
   const corridors = svgDocument.getElementById('corridors');
   if (!corridors) throw new Error('The reference corridor layer is missing.');
@@ -165,6 +175,7 @@ export function createCampusScene(host: HTMLElement, places: CampusPlace[], layo
       base.name='route-base';ribbon.name=`route-${(path.userData?.node as Element|undefined)?.id??color}`;scene.add(base,ribbon);
     }
   }
+  }
   const labels = places.map(place => {
     const button = document.createElementNS('http://www.w3.org/1999/xhtml', 'button') as HTMLButtonElement;
     button.type = 'button';
@@ -173,6 +184,12 @@ export function createCampusScene(host: HTMLElement, places: CampusPlace[], layo
     if(place.kind==='building'&&place.floor===2)button.classList.add('campus-floor-label');
     button.setAttribute('aria-label', `Locate ${place.label}, ${place.detail}`);
     if (place.color) button.style.setProperty('--place-color', place.color);
+    const periods = schedule.filter(entry => entry.roomId === place.id);
+    if (periods.length) {
+      button.textContent = `${periods.map(entry => entry.name).join(' / ')} · ${place.label}`;
+      button.classList.add('campus-label-schedule');
+      button.style.setProperty('--period-color', periods[0].color);
+    }
     button.addEventListener('click', () => onSelect(place));
     labelLayer.append(button);
     return {place, button};
@@ -202,7 +219,9 @@ export function createCampusScene(host: HTMLElement, places: CampusPlace[], layo
     renderer.render(scene,camera);
     const close = camera.position.distanceTo(controls.target) < 1050;
     for (const {place,button} of labels) {
-      const show = placeVisible(place, floorMode) && (place.kind !== 'room' || (close && (place.building === selected?.building || (floorMode === '2' && place.floor === 2))));
+      const scheduled = schedule.some(entry => entry.roomId === place.id);
+      const show = placeVisible(place, floorMode) && (showEvacuation || place.kind !== 'zone' || place.id === selected?.id)
+        && (place.kind !== 'room' || (close && (scheduled || place.building === selected?.building || (floorMode === '2' && place.floor === 2))));
       const buildingSelected=place.kind==='building'&&selected?.kind==='building'&&place.building===selected.building;
       button.classList.toggle('is-selected',buildingSelected||(place.kind!=='building'&&place.id===selected?.id));
       if(place.kind==='building') {
@@ -214,19 +233,33 @@ export function createCampusScene(host: HTMLElement, places: CampusPlace[], layo
     }
     // Both the room and whole-building labels must remain independently clickable.
     const buildingRects=new Map<string,DOMRect>();
-    for(const {place,button} of labels)if(place.kind==='building'&&!button.hidden)buildingRects.set(`${place.building}:${place.floor}`,button.getBoundingClientRect());
-    const hostBottom=host.getBoundingClientRect().bottom;
+    const occupied: Array<{left:number;right:number;top:number;bottom:number}> = [];
+    for(const {place,button} of labels)if(place.kind!=='room'&&!button.hidden){
+      const rect = button.getBoundingClientRect();
+      occupied.push(rect);
+      if(place.kind==='building')buildingRects.set(`${place.building}:${place.floor}`,rect);
+    }
+    const hostRect=host.getBoundingClientRect();
     for(const {place,button} of labels){
       if(place.kind!=='room'||button.hidden)continue;
+      if(schedule.some(entry=>entry.roomId===place.id)){
+        const rect=button.getBoundingClientRect();
+        const offsets=[0,...Array.from({length:12},(_,index)=>[(index+1)*18,-(index+1)*18]).flat()];
+        const offset=offsets.find(dy=>rect.top+dy>hostRect.top+12&&rect.bottom+dy<hostRect.bottom-12
+          &&occupied.every(other=>rect.right+5<=other.left||rect.left-5>=other.right||rect.bottom+dy+5<=other.top||rect.top+dy-5>=other.bottom))??0;
+        button.style.transform+=` translateY(${offset}px)`;
+        occupied.push({left:rect.left,right:rect.right,top:rect.top+offset,bottom:rect.bottom+offset});
+        continue;
+      }
       const building=buildingRects.get(`${place.building}:${place.floor}`);
       if(!building)continue;
       const room=button.getBoundingClientRect();
       if(room.right<=building.left||room.left>=building.right||room.bottom<=building.top||room.top>=building.bottom)continue;
       const down=building.bottom-room.top+6;
-      const offset=room.bottom+down<hostBottom-6?down:building.top-room.bottom-6;
+      const offset=room.bottom+down<hostRect.bottom-6?down:building.top-room.bottom-6;
       button.style.transform+=` translateY(${offset}px)`;
     }
-    projectLabel(routeLabel, world([920,245],24), floorMode!=='2');
+    projectLabel(routeLabel, world([920,245],24), showEvacuation && floorMode!=='2');
   }
   function resize() {
     const width=host.clientWidth, height=host.clientHeight;

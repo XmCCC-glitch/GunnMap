@@ -1,8 +1,10 @@
 # Reviewing evacuation evidence
 
-The September 3, 2026 campus site map identifies room locations. It contains no
-evacuation routes or assembly areas. The evidence review on October 3, 2026 did
-not have a current school-issued evacuation plan to verify. All room assignments
+The September 3, 2026 campus site map identifies room locations. The November 4
+review also records the October 22 school notice and its attachment in
+`src/map/evacuation-reference-2026-10-22.json`. Its four broad assembly zones are
+shown as a reference redraw on the current base; exact redrawn paths and room
+assignments have not been verified. All automatic room assignments
 therefore remain **unconfirmed**; the earlier annotated reference must not be
 reused for the new layout.
 

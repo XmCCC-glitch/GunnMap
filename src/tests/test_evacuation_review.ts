@@ -25,7 +25,7 @@ function plan(): EvacuationData {
     sourceFile: 'synthetic-school-plan.png', sourceImageSha256: 'a'.repeat(64), verifiedOn: '2026-10-03',
   };
   value.review = {
-    ...value.review, status: 'verified_school_plan', verifiedBy: 'Synthetic school contact',
+    ...value.review, checkedOn: '2026-10-03', status: 'verified_school_plan', verifiedBy: 'Synthetic school contact',
     missingEvidence: [], note: 'Synthetic verified-plan fixture; not a real school instruction.',
   };
   value.groups = Object.fromEntries(['red', 'blue', 'green', 'black'].map(group => [group, {
@@ -41,7 +41,7 @@ test('the current evidence review is pending and every selectable room remains u
   const overview = evacuationOverview();
   assert.equal(overview.review.status, 'pending_school_plan');
   assert.equal(overview.review.mapRevision, MAP_REVISION);
-  assert.equal(overview.review.checkedOn, '2026-10-03');
+  assert.equal(overview.review.checkedOn, '2026-11-04');
   assert.ok(overview.review.missingEvidence.length > 0);
   assert.equal(overview.provenance.verifiedOn, null);
   assert.equal(overview.routesAvailable, false);
