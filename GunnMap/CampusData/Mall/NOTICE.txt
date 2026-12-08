@@ -1,0 +1,7 @@
+Poly Haven texture maps (CC0 1.0 Universal)
+
+Wood Floor by Dimitrios Savva — https://polyhaven.com/a/wood_floor
+White Plaster 02 — https://polyhaven.com/a/white_plaster_02
+
+License: https://creativecommons.org/publicdomain/zero/1.0/
+The mall layout and geometry are original to the GunnMap demo.

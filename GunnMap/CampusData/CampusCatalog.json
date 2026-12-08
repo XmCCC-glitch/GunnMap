@@ -1,0 +1,5843 @@
+{
+  "source": "https://github.com/XmCCC-glitch/GunnMap/tree/ac8ebe82c2a8344d617c5c01ab340c94f7753620",
+  "mapSource": "https://resources.finalsite.net/images/v1788460107/pausdorg/fjembaqy0v2pmychgxlp/UpdatedGunncampusMap9-3-26.pdf",
+  "mapWidth": 2448,
+  "mapHeight": 1584,
+  "places": [
+    {
+      "id": "R001",
+      "name": "A101",
+      "roomNumber": "A101",
+      "kind": "room",
+      "building": "A Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "A101"
+      ],
+      "polygons": [
+        [
+          [
+            0.3051471,
+            0.6193182
+          ],
+          [
+            0.3239379,
+            0.6193182
+          ],
+          [
+            0.3239379,
+            0.6313131
+          ],
+          [
+            0.3051471,
+            0.6313131
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R002",
+      "name": "A104",
+      "roomNumber": "A104",
+      "kind": "room",
+      "building": "A Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "A104"
+      ],
+      "polygons": [
+        [
+          [
+            0.3112745,
+            0.6325758
+          ],
+          [
+            0.3296569,
+            0.6325758
+          ],
+          [
+            0.3382353,
+            0.635101
+          ],
+          [
+            0.3341503,
+            0.6609848
+          ],
+          [
+            0.3292484,
+            0.6635101
+          ],
+          [
+            0.3112745,
+            0.6635101
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R003",
+      "name": "A109",
+      "roomNumber": "A109",
+      "kind": "room",
+      "building": "A Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "A109"
+      ],
+      "polygons": [
+        [
+          [
+            0.3051471,
+            0.6313131
+          ],
+          [
+            0.310866,
+            0.6313131
+          ],
+          [
+            0.310866,
+            0.647096
+          ],
+          [
+            0.3051471,
+            0.647096
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R004",
+      "name": "A119",
+      "roomNumber": "A119",
+      "kind": "room",
+      "building": "A Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "A119"
+      ],
+      "polygons": [
+        [
+          [
+            0.2908497,
+            0.6369949
+          ],
+          [
+            0.3047386,
+            0.6369949
+          ],
+          [
+            0.3047386,
+            0.6483586
+          ],
+          [
+            0.2908497,
+            0.6483586
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R005",
+      "name": "A120",
+      "roomNumber": "A120",
+      "kind": "room",
+      "building": "A Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "A120"
+      ],
+      "polygons": [
+        [
+          [
+            0.2908497,
+            0.6231061
+          ],
+          [
+            0.3047386,
+            0.6231061
+          ],
+          [
+            0.3047386,
+            0.6369949
+          ],
+          [
+            0.2908497,
+            0.6369949
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R006",
+      "name": "A134",
+      "roomNumber": "A134",
+      "kind": "room",
+      "building": "A Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "A134"
+      ],
+      "polygons": [
+        [
+          [
+            0.2765523,
+            0.5757576
+          ],
+          [
+            0.2765523,
+            0.6066919
+          ],
+          [
+            0.3043301,
+            0.6066919
+          ],
+          [
+            0.3047386,
+            0.5757576
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R007",
+      "name": "A137",
+      "roomNumber": "A137",
+      "kind": "room",
+      "building": "A Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "A137"
+      ],
+      "polygons": [
+        [
+          [
+            0.2769608,
+            0.6237374
+          ],
+          [
+            0.2839052,
+            0.6237374
+          ],
+          [
+            0.2839052,
+            0.6433081
+          ],
+          [
+            0.2769608,
+            0.6433081
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R008",
+      "name": "B101",
+      "roomNumber": "B101",
+      "kind": "room",
+      "building": "B Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "B101"
+      ],
+      "polygons": [
+        [
+          [
+            0.2651144,
+            0.6508838
+          ],
+          [
+            0.2700163,
+            0.6508838
+          ],
+          [
+            0.2700163,
+            0.6729798
+          ],
+          [
+            0.2651144,
+            0.6729798
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R009",
+      "name": "B102",
+      "roomNumber": "B102",
+      "kind": "room",
+      "building": "B Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "B102"
+      ],
+      "polygons": [
+        [
+          [
+            0.245915,
+            0.6502525
+          ],
+          [
+            0.245915,
+            0.6780303
+          ],
+          [
+            0.2642974,
+            0.6780303
+          ],
+          [
+            0.2642974,
+            0.6502525
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R010",
+      "name": "B103",
+      "roomNumber": "B103",
+      "kind": "room",
+      "building": "B Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "B103"
+      ],
+      "polygons": [
+        [
+          [
+            0.2169118,
+            0.6628788
+          ],
+          [
+            0.2169118,
+            0.6704545
+          ],
+          [
+            0.245098,
+            0.6704545
+          ],
+          [
+            0.245098,
+            0.645202
+          ],
+          [
+            0.2222222,
+            0.6439394
+          ],
+          [
+            0.2222222,
+            0.6622475
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R011",
+      "name": "B107",
+      "roomNumber": "B107",
+      "kind": "room",
+      "building": "B Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "B107"
+      ],
+      "polygons": [
+        [
+          [
+            0.2263072,
+            0.6313131
+          ],
+          [
+            0.2373366,
+            0.6313131
+          ],
+          [
+            0.2373366,
+            0.6426768
+          ],
+          [
+            0.2263072,
+            0.6426768
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R012",
+      "name": "B111",
+      "roomNumber": "B111",
+      "kind": "room",
+      "building": "B Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "B111"
+      ],
+      "polygons": [
+        [
+          [
+            0.2177288,
+            0.6199495
+          ],
+          [
+            0.2275327,
+            0.6199495
+          ],
+          [
+            0.2275327,
+            0.6313131
+          ],
+          [
+            0.2177288,
+            0.6313131
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R013",
+      "name": "B112",
+      "roomNumber": "B112",
+      "kind": "room",
+      "building": "B Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "B112"
+      ],
+      "polygons": [
+        [
+          [
+            0.2275327,
+            0.6199495
+          ],
+          [
+            0.2373366,
+            0.6199495
+          ],
+          [
+            0.2373366,
+            0.6313131
+          ],
+          [
+            0.2275327,
+            0.6313131
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R014",
+      "name": "B116",
+      "roomNumber": "B116",
+      "kind": "room",
+      "building": "B Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "B116"
+      ],
+      "polygons": [
+        [
+          [
+            0.2173203,
+            0.6054293
+          ],
+          [
+            0.2401961,
+            0.6054293
+          ],
+          [
+            0.2401961,
+            0.6199495
+          ],
+          [
+            0.2173203,
+            0.6199495
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R015",
+      "name": "B117",
+      "roomNumber": "B117",
+      "kind": "room",
+      "building": "B Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "B117"
+      ],
+      "polygons": [
+        [
+          [
+            0.2173203,
+            0.5688131
+          ],
+          [
+            0.2173203,
+            0.5934343
+          ],
+          [
+            0.2263072,
+            0.5984848
+          ],
+          [
+            0.2348856,
+            0.5978535
+          ],
+          [
+            0.2401961,
+            0.604798
+          ],
+          [
+            0.245098,
+            0.604798
+          ],
+          [
+            0.2446895,
+            0.5688131
+          ],
+          [
+            0.2385621,
+            0.5688131
+          ],
+          [
+            0.2361111,
+            0.5770202
+          ],
+          [
+            0.2234477,
+            0.5770202
+          ],
+          [
+            0.2230392,
+            0.5688131
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R016",
+      "name": "B120",
+      "roomNumber": "B120",
+      "kind": "room",
+      "building": "B Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "B120"
+      ],
+      "polygons": [
+        [
+          [
+            0.245915,
+            0.5353535
+          ],
+          [
+            0.2385621,
+            0.5675505
+          ],
+          [
+            0.2455065,
+            0.5681818
+          ],
+          [
+            0.2455065,
+            0.5909091
+          ],
+          [
+            0.2593954,
+            0.5909091
+          ],
+          [
+            0.2691993,
+            0.5486111
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R017",
+      "name": "C1",
+      "roomNumber": "C1",
+      "kind": "room",
+      "building": "C Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "C1"
+      ],
+      "polygons": [
+        [
+          [
+            0.1658497,
+            0.5871212
+          ],
+          [
+            0.1658497,
+            0.6092172
+          ],
+          [
+            0.1801471,
+            0.6092172
+          ],
+          [
+            0.1801471,
+            0.5871212
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R018",
+      "name": "C2",
+      "roomNumber": "C2",
+      "kind": "room",
+      "building": "C Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "C2"
+      ],
+      "polygons": [
+        [
+          [
+            0.1658497,
+            0.5656566
+          ],
+          [
+            0.1658497,
+            0.5864899
+          ],
+          [
+            0.1801471,
+            0.5864899
+          ],
+          [
+            0.1801471,
+            0.5656566
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R019",
+      "name": "C3",
+      "roomNumber": "C3",
+      "kind": "room",
+      "building": "C Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "C3"
+      ],
+      "polygons": [
+        [
+          [
+            0.1658497,
+            0.542298
+          ],
+          [
+            0.1658497,
+            0.5643939
+          ],
+          [
+            0.1801471,
+            0.5643939
+          ],
+          [
+            0.1801471,
+            0.542298
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R020",
+      "name": "C4",
+      "roomNumber": "C4",
+      "kind": "room",
+      "building": "C Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "C4"
+      ],
+      "polygons": [
+        [
+          [
+            0.1658497,
+            0.520202
+          ],
+          [
+            0.1658497,
+            0.5410354
+          ],
+          [
+            0.1862745,
+            0.5410354
+          ],
+          [
+            0.185866,
+            0.520202
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R021",
+      "name": "C5",
+      "roomNumber": "C5",
+      "kind": "room",
+      "building": "C Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "C5"
+      ],
+      "polygons": [
+        [
+          [
+            0.1870915,
+            0.520202
+          ],
+          [
+            0.1870915,
+            0.5296717
+          ],
+          [
+            0.188317,
+            0.5265152
+          ],
+          [
+            0.191585,
+            0.5284091
+          ],
+          [
+            0.188317,
+            0.5290404
+          ],
+          [
+            0.188317,
+            0.5328283
+          ],
+          [
+            0.191585,
+            0.5315657
+          ],
+          [
+            0.1895425,
+            0.5353535
+          ],
+          [
+            0.1870915,
+            0.5315657
+          ],
+          [
+            0.1870915,
+            0.5410354
+          ],
+          [
+            0.1956699,
+            0.5410354
+          ],
+          [
+            0.1956699,
+            0.520202
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R022",
+      "name": "C6",
+      "roomNumber": "C6",
+      "kind": "room",
+      "building": "C Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "C6"
+      ],
+      "polygons": [
+        [
+          [
+            0.1813725,
+            0.542298
+          ],
+          [
+            0.1813725,
+            0.5643939
+          ],
+          [
+            0.1956699,
+            0.5643939
+          ],
+          [
+            0.1956699,
+            0.542298
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R023",
+      "name": "C7",
+      "roomNumber": "C7",
+      "kind": "room",
+      "building": "C Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "C7"
+      ],
+      "polygons": [
+        [
+          [
+            0.1809641,
+            0.5656566
+          ],
+          [
+            0.1809641,
+            0.5864899
+          ],
+          [
+            0.1952614,
+            0.5864899
+          ],
+          [
+            0.1952614,
+            0.5656566
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R024",
+      "name": "C8",
+      "roomNumber": "C8",
+      "kind": "room",
+      "building": "C Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "C8"
+      ],
+      "polygons": [
+        [
+          [
+            0.1809641,
+            0.5871212
+          ],
+          [
+            0.1809641,
+            0.6092172
+          ],
+          [
+            0.1952614,
+            0.6092172
+          ],
+          [
+            0.1952614,
+            0.5871212
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R025",
+      "name": "Library",
+      "roomNumber": "D-LIB",
+      "kind": "facility",
+      "building": "D Building",
+      "floor": null,
+      "description": "Campus library and study space.",
+      "aliases": [
+        "library",
+        "D-LIB"
+      ],
+      "polygons": [
+        [
+          [
+            0.0890523,
+            0.5669192
+          ],
+          [
+            0.1323529,
+            0.5669192
+          ],
+          [
+            0.1323529,
+            0.5984848
+          ],
+          [
+            0.1262255,
+            0.5984848
+          ],
+          [
+            0.1262255,
+            0.6433081
+          ],
+          [
+            0.0829248,
+            0.6433081
+          ],
+          [
+            0.0829248,
+            0.5984848
+          ],
+          [
+            0.0890523,
+            0.5984848
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R026",
+      "name": "D1",
+      "roomNumber": "D1",
+      "kind": "room",
+      "building": "D Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "D1"
+      ],
+      "polygons": [
+        [
+          [
+            0.1327614,
+            0.5643939
+          ],
+          [
+            0.1327614,
+            0.5858586
+          ],
+          [
+            0.1495098,
+            0.5864899
+          ],
+          [
+            0.1495098,
+            0.5643939
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R027",
+      "name": "D2",
+      "roomNumber": "D2",
+      "kind": "room",
+      "building": "D Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "D2"
+      ],
+      "polygons": [
+        [
+          [
+            0.1331699,
+            0.5877525
+          ],
+          [
+            0.1331699,
+            0.6079545
+          ],
+          [
+            0.1499183,
+            0.6085859
+          ],
+          [
+            0.1499183,
+            0.5877525
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R035",
+      "name": "F1",
+      "roomNumber": "F1",
+      "kind": "room",
+      "building": "F Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "F1"
+      ],
+      "polygons": [
+        [
+          [
+            0.1323529,
+            0.4917929
+          ],
+          [
+            0.1323529,
+            0.5126263
+          ],
+          [
+            0.1462418,
+            0.5126263
+          ],
+          [
+            0.1462418,
+            0.4917929
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R036",
+      "name": "F2",
+      "roomNumber": "F2",
+      "kind": "room",
+      "building": "F Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "F2"
+      ],
+      "polygons": [
+        [
+          [
+            0.1323529,
+            0.4248737
+          ],
+          [
+            0.1323529,
+            0.4469697
+          ],
+          [
+            0.1609477,
+            0.4469697
+          ],
+          [
+            0.1609477,
+            0.4381313
+          ],
+          [
+            0.1470588,
+            0.4375
+          ],
+          [
+            0.1470588,
+            0.4248737
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R037",
+      "name": "F4",
+      "roomNumber": "F4",
+      "kind": "room",
+      "building": "F Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "F4"
+      ],
+      "polygons": [
+        [
+          [
+            0.1421569,
+            0.4488636
+          ],
+          [
+            0.1421569,
+            0.469697
+          ],
+          [
+            0.1609477,
+            0.469697
+          ],
+          [
+            0.1609477,
+            0.4488636
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R038",
+      "name": "F5",
+      "roomNumber": "F5",
+      "kind": "room",
+      "building": "F Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "F5"
+      ],
+      "polygons": [
+        [
+          [
+            0.1421569,
+            0.4703283
+          ],
+          [
+            0.1421569,
+            0.4905303
+          ],
+          [
+            0.1609477,
+            0.4905303
+          ],
+          [
+            0.1609477,
+            0.4703283
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R039",
+      "name": "F6",
+      "roomNumber": "F6",
+      "kind": "room",
+      "building": "F Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "F6"
+      ],
+      "polygons": [
+        [
+          [
+            0.1470588,
+            0.4917929
+          ],
+          [
+            0.1470588,
+            0.5126263
+          ],
+          [
+            0.1609477,
+            0.5126263
+          ],
+          [
+            0.1609477,
+            0.4924242
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R040",
+      "name": "G1",
+      "roomNumber": "G1",
+      "kind": "room",
+      "building": "G Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "G1"
+      ],
+      "polygons": [
+        [
+          [
+            0.1650327,
+            0.3977273
+          ],
+          [
+            0.1650327,
+            0.4185606
+          ],
+          [
+            0.1793301,
+            0.4185606
+          ],
+          [
+            0.1793301,
+            0.3977273
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R041",
+      "name": "G2",
+      "roomNumber": "G2",
+      "kind": "room",
+      "building": "G Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "G2"
+      ],
+      "polygons": [
+        [
+          [
+            0.1650327,
+            0.375
+          ],
+          [
+            0.1650327,
+            0.3964646
+          ],
+          [
+            0.1793301,
+            0.3964646
+          ],
+          [
+            0.1793301,
+            0.375
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R042",
+      "name": "G3",
+      "roomNumber": "G3",
+      "kind": "room",
+      "building": "G Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "G3"
+      ],
+      "polygons": [
+        [
+          [
+            0.1650327,
+            0.3289141
+          ],
+          [
+            0.1650327,
+            0.3503788
+          ],
+          [
+            0.1793301,
+            0.3503788
+          ],
+          [
+            0.1793301,
+            0.3289141
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R043",
+      "name": "G4",
+      "roomNumber": "G4",
+      "kind": "room",
+      "building": "G Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "G4"
+      ],
+      "polygons": [
+        [
+          [
+            0.1801471,
+            0.3289141
+          ],
+          [
+            0.1801471,
+            0.3503788
+          ],
+          [
+            0.1944444,
+            0.3503788
+          ],
+          [
+            0.1944444,
+            0.3289141
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R044",
+      "name": "G5",
+      "roomNumber": "G5",
+      "kind": "room",
+      "building": "G Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "G5"
+      ],
+      "polygons": [
+        [
+          [
+            0.1650327,
+            0.3522727
+          ],
+          [
+            0.1650327,
+            0.3731061
+          ],
+          [
+            0.1944444,
+            0.3731061
+          ],
+          [
+            0.1944444,
+            0.3522727
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R045",
+      "name": "G6",
+      "roomNumber": "G6",
+      "kind": "room",
+      "building": "G Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "G6"
+      ],
+      "polygons": [
+        [
+          [
+            0.1801471,
+            0.375
+          ],
+          [
+            0.1801471,
+            0.3964646
+          ],
+          [
+            0.1944444,
+            0.3964646
+          ],
+          [
+            0.1944444,
+            0.375
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R046",
+      "name": "G7",
+      "roomNumber": "G7",
+      "kind": "room",
+      "building": "G Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "G7"
+      ],
+      "polygons": [
+        [
+          [
+            0.1801471,
+            0.3977273
+          ],
+          [
+            0.1801471,
+            0.4185606
+          ],
+          [
+            0.1944444,
+            0.4185606
+          ],
+          [
+            0.1944444,
+            0.3977273
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R047",
+      "name": "H1",
+      "roomNumber": "H1",
+      "kind": "room",
+      "building": "H Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "H1"
+      ],
+      "polygons": [
+        [
+          [
+            0.0915033,
+            0.3592172
+          ],
+          [
+            0.0915033,
+            0.3844697
+          ],
+          [
+            0.1066176,
+            0.3844697
+          ],
+          [
+            0.1066176,
+            0.3762626
+          ],
+          [
+            0.1086601,
+            0.3756313
+          ],
+          [
+            0.1086601,
+            0.3592172
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R048",
+      "name": "H2",
+      "roomNumber": "H2",
+      "kind": "room",
+      "building": "H Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "H2"
+      ],
+      "polygons": [
+        [
+          [
+            0.0910948,
+            0.3333333
+          ],
+          [
+            0.0915033,
+            0.3579545
+          ],
+          [
+            0.1086601,
+            0.3579545
+          ],
+          [
+            0.1082516,
+            0.3371212
+          ],
+          [
+            0.1045752,
+            0.3371212
+          ],
+          [
+            0.1041667,
+            0.3333333
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R049",
+      "name": "H3",
+      "roomNumber": "H3",
+      "kind": "room",
+      "building": "H Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "H3"
+      ],
+      "polygons": [
+        [
+          [
+            0.1090686,
+            0.3257576
+          ],
+          [
+            0.1090686,
+            0.3535354
+          ],
+          [
+            0.125,
+            0.3535354
+          ],
+          [
+            0.125,
+            0.3263889
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R050",
+      "name": "H4",
+      "roomNumber": "H4",
+      "kind": "room",
+      "building": "H Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "H4"
+      ],
+      "polygons": [
+        [
+          [
+            0.1348039,
+            0.3497475
+          ],
+          [
+            0.1348039,
+            0.3554293
+          ],
+          [
+            0.1323529,
+            0.3560606
+          ],
+          [
+            0.1323529,
+            0.3762626
+          ],
+          [
+            0.1491013,
+            0.3762626
+          ],
+          [
+            0.1491013,
+            0.3497475
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R051",
+      "name": "H5",
+      "roomNumber": "H5",
+      "kind": "room",
+      "building": "H Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "H5"
+      ],
+      "polygons": [
+        [
+          [
+            0.1323529,
+            0.3781566
+          ],
+          [
+            0.1323529,
+            0.4015152
+          ],
+          [
+            0.1491013,
+            0.4015152
+          ],
+          [
+            0.1491013,
+            0.3775253
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R052",
+      "name": "H110",
+      "roomNumber": "H110",
+      "kind": "room",
+      "building": "H Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "H110"
+      ],
+      "polygons": [
+        [
+          [
+            0.1115196,
+            0.3857323
+          ],
+          [
+            0.0951797,
+            0.3863636
+          ],
+          [
+            0.0951797,
+            0.3996212
+          ],
+          [
+            0.1082516,
+            0.3996212
+          ],
+          [
+            0.1082516,
+            0.3901515
+          ],
+          [
+            0.1115196,
+            0.3895202
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R053",
+      "name": "H112",
+      "roomNumber": "H112",
+      "kind": "room",
+      "building": "H Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "H112"
+      ],
+      "polygons": [
+        [
+          [
+            0.0947712,
+            0.4015152
+          ],
+          [
+            0.0951797,
+            0.4135101
+          ],
+          [
+            0.1078431,
+            0.4135101
+          ],
+          [
+            0.1078431,
+            0.4015152
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R054",
+      "name": "J1",
+      "roomNumber": "J1",
+      "kind": "room",
+      "building": "J Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "J1"
+      ],
+      "polygons": [
+        [
+          [
+            0.1752451,
+            0.2058081
+          ],
+          [
+            0.1752451,
+            0.2380051
+          ],
+          [
+            0.1928105,
+            0.2380051
+          ],
+          [
+            0.1928105,
+            0.2058081
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R055",
+      "name": "J2",
+      "roomNumber": "J2",
+      "kind": "room",
+      "building": "J Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "J2"
+      ],
+      "polygons": [
+        [
+          [
+            0.1760621,
+            0.2613636
+          ],
+          [
+            0.1760621,
+            0.2941919
+          ],
+          [
+            0.1928105,
+            0.2941919
+          ],
+          [
+            0.1928105,
+            0.2613636
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R056",
+      "name": "J3",
+      "roomNumber": "J3",
+      "kind": "room",
+      "building": "J Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "J3"
+      ],
+      "polygons": [
+        [
+          [
+            0.1576797,
+            0.2064394
+          ],
+          [
+            0.1572712,
+            0.2386364
+          ],
+          [
+            0.1748366,
+            0.2386364
+          ],
+          [
+            0.1748366,
+            0.2064394
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R057",
+      "name": "J4",
+      "roomNumber": "J4",
+      "kind": "room",
+      "building": "J Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "J4"
+      ],
+      "polygons": [
+        [
+          [
+            0.1580882,
+            0.2607323
+          ],
+          [
+            0.1580882,
+            0.2935606
+          ],
+          [
+            0.1752451,
+            0.2935606
+          ],
+          [
+            0.1752451,
+            0.2607323
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R058",
+      "name": "J5",
+      "roomNumber": "J5",
+      "kind": "room",
+      "building": "J Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "J5"
+      ],
+      "polygons": [
+        [
+          [
+            0.1392974,
+            0.2064394
+          ],
+          [
+            0.1397059,
+            0.2386364
+          ],
+          [
+            0.1564542,
+            0.2386364
+          ],
+          [
+            0.1564542,
+            0.2064394
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R059",
+      "name": "J6",
+      "roomNumber": "J6",
+      "kind": "room",
+      "building": "J Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "J6"
+      ],
+      "polygons": [
+        [
+          [
+            0.1401144,
+            0.2613636
+          ],
+          [
+            0.1401144,
+            0.2941919
+          ],
+          [
+            0.1572712,
+            0.2941919
+          ],
+          [
+            0.1572712,
+            0.2613636
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R060",
+      "name": "J7",
+      "roomNumber": "J7",
+      "kind": "room",
+      "building": "J Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "J7"
+      ],
+      "polygons": [
+        [
+          [
+            0.1213235,
+            0.2058081
+          ],
+          [
+            0.1213235,
+            0.239899
+          ],
+          [
+            0.1388889,
+            0.239899
+          ],
+          [
+            0.1388889,
+            0.2058081
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R061",
+      "name": "J8",
+      "roomNumber": "J8",
+      "kind": "room",
+      "building": "J Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "J8"
+      ],
+      "polygons": [
+        [
+          [
+            0.121732,
+            0.2607323
+          ],
+          [
+            0.121732,
+            0.2935606
+          ],
+          [
+            0.1397059,
+            0.2935606
+          ],
+          [
+            0.1392974,
+            0.2607323
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R062",
+      "name": "J9",
+      "roomNumber": "J9",
+      "kind": "room",
+      "building": "J Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "J9"
+      ],
+      "polygons": [
+        [
+          [
+            0.1033497,
+            0.2058081
+          ],
+          [
+            0.1033497,
+            0.239899
+          ],
+          [
+            0.1205065,
+            0.239899
+          ],
+          [
+            0.1205065,
+            0.2058081
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R063",
+      "name": "J10",
+      "roomNumber": "J10",
+      "kind": "room",
+      "building": "J Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "J10"
+      ],
+      "polygons": [
+        [
+          [
+            0.1033497,
+            0.2613636
+          ],
+          [
+            0.1033497,
+            0.2941919
+          ],
+          [
+            0.1205065,
+            0.2941919
+          ],
+          [
+            0.1205065,
+            0.2613636
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R064",
+      "name": "K1",
+      "roomNumber": "K1",
+      "kind": "room",
+      "building": "K Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "K1"
+      ],
+      "polygons": [
+        [
+          [
+            0.2156863,
+            0.3295455
+          ],
+          [
+            0.2156863,
+            0.3497475
+          ],
+          [
+            0.2299837,
+            0.3497475
+          ],
+          [
+            0.2299837,
+            0.3301768
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R065",
+      "name": "K2",
+      "roomNumber": "K2",
+      "kind": "room",
+      "building": "K Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "K2"
+      ],
+      "polygons": [
+        [
+          [
+            0.2156863,
+            0.2607323
+          ],
+          [
+            0.2156863,
+            0.2796717
+          ],
+          [
+            0.2295752,
+            0.2796717
+          ],
+          [
+            0.2295752,
+            0.2607323
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R068",
+      "name": "K5",
+      "roomNumber": "K5",
+      "kind": "room",
+      "building": "K Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "K5"
+      ],
+      "polygons": [
+        [
+          [
+            0.2696078,
+            0.2487374
+          ],
+          [
+            0.2781863,
+            0.2487374
+          ],
+          [
+            0.2781863,
+            0.2683081
+          ],
+          [
+            0.2696078,
+            0.2683081
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R070",
+      "name": "K6",
+      "roomNumber": "K6",
+      "kind": "room",
+      "building": "K Building",
+      "floor": null,
+      "description": "K6 (lower map location)",
+      "aliases": [
+        "K6 (lower map location)",
+        "K6"
+      ],
+      "polygons": [
+        [
+          [
+            0.2867647,
+            0.3270202
+          ],
+          [
+            0.2867647,
+            0.3478535
+          ],
+          [
+            0.2957516,
+            0.3478535
+          ],
+          [
+            0.2957516,
+            0.3270202
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R072",
+      "name": "K8",
+      "roomNumber": "K8",
+      "kind": "room",
+      "building": "K Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "K8"
+      ],
+      "polygons": [
+        [
+          [
+            0.2818627,
+            0.2853535
+          ],
+          [
+            0.2818627,
+            0.3169192
+          ],
+          [
+            0.2957516,
+            0.3169192
+          ],
+          [
+            0.2957516,
+            0.2853535
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R073",
+      "name": "K9",
+      "roomNumber": "K9",
+      "kind": "room",
+      "building": "K Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "K9"
+      ],
+      "polygons": [
+        [
+          [
+            0.2818627,
+            0.260101
+          ],
+          [
+            0.2818627,
+            0.2752525
+          ],
+          [
+            0.2957516,
+            0.2752525
+          ],
+          [
+            0.2957516,
+            0.260101
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R074",
+      "name": "K10",
+      "roomNumber": "K10",
+      "kind": "room",
+      "building": "K Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "K10"
+      ],
+      "polygons": [
+        [
+          [
+            0.2965686,
+            0.260101
+          ],
+          [
+            0.2965686,
+            0.2752525
+          ],
+          [
+            0.310049,
+            0.2752525
+          ],
+          [
+            0.310049,
+            0.260101
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R075",
+      "name": "K12",
+      "roomNumber": "K12",
+      "kind": "room",
+      "building": "K Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "K12"
+      ],
+      "polygons": [
+        [
+          [
+            0.2965686,
+            0.2847222
+          ],
+          [
+            0.2965686,
+            0.3162879
+          ],
+          [
+            0.310049,
+            0.3162879
+          ],
+          [
+            0.310049,
+            0.2847222
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R076",
+      "name": "K13",
+      "roomNumber": "K13",
+      "kind": "room",
+      "building": "K Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "K13"
+      ],
+      "polygons": [
+        [
+          [
+            0.2965686,
+            0.3270202
+          ],
+          [
+            0.2965686,
+            0.3478535
+          ],
+          [
+            0.3059641,
+            0.3478535
+          ],
+          [
+            0.3059641,
+            0.3270202
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R077",
+      "name": "K14",
+      "roomNumber": "K14",
+      "kind": "room",
+      "building": "K Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "K14"
+      ],
+      "polygons": [
+        [
+          [
+            0.2638889,
+            0.3276515
+          ],
+          [
+            0.2638889,
+            0.3478535
+          ],
+          [
+            0.2773693,
+            0.3478535
+          ],
+          [
+            0.2773693,
+            0.3276515
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R078",
+      "name": "K15",
+      "roomNumber": "K15",
+      "kind": "room",
+      "building": "K Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "K15"
+      ],
+      "polygons": [
+        [
+          [
+            0.249183,
+            0.3276515
+          ],
+          [
+            0.249183,
+            0.3478535
+          ],
+          [
+            0.2634804,
+            0.3478535
+          ],
+          [
+            0.2630719,
+            0.3276515
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R079",
+      "name": "K16",
+      "roomNumber": "K16",
+      "kind": "room",
+      "building": "K Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "K16"
+      ],
+      "polygons": [
+        [
+          [
+            0.2544935,
+            0.3497475
+          ],
+          [
+            0.2544935,
+            0.3592172
+          ],
+          [
+            0.2724673,
+            0.3592172
+          ],
+          [
+            0.2724673,
+            0.3497475
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R080",
+      "name": "K100",
+      "roomNumber": "K100",
+      "kind": "room",
+      "building": "K Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "K100"
+      ],
+      "polygons": [
+        [
+          [
+            0.2365196,
+            0.2815657
+          ],
+          [
+            0.2365196,
+            0.2941919
+          ],
+          [
+            0.2308007,
+            0.2948232
+          ],
+          [
+            0.2308007,
+            0.3150253
+          ],
+          [
+            0.2361111,
+            0.3162879
+          ],
+          [
+            0.2361111,
+            0.3282828
+          ],
+          [
+            0.2381536,
+            0.3282828
+          ],
+          [
+            0.2381536,
+            0.3194444
+          ],
+          [
+            0.244281,
+            0.3188131
+          ],
+          [
+            0.244281,
+            0.292298
+          ],
+          [
+            0.2385621,
+            0.292298
+          ],
+          [
+            0.2381536,
+            0.2815657
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R081",
+      "name": "K102",
+      "roomNumber": "K102",
+      "kind": "room",
+      "building": "K Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "K102"
+      ],
+      "polygons": [
+        [
+          [
+            0.2308007,
+            0.2607323
+          ],
+          [
+            0.2308007,
+            0.2796717
+          ],
+          [
+            0.244281,
+            0.2796717
+          ],
+          [
+            0.244281,
+            0.2607323
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R082",
+      "name": "K105",
+      "roomNumber": "K105",
+      "kind": "room",
+      "building": "K Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "K105"
+      ],
+      "polygons": [
+        [
+          [
+            0.2156863,
+            0.2815657
+          ],
+          [
+            0.2156863,
+            0.2929293
+          ],
+          [
+            0.2295752,
+            0.2929293
+          ],
+          [
+            0.2295752,
+            0.2815657
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R083",
+      "name": "K107",
+      "roomNumber": "K107",
+      "kind": "room",
+      "building": "K Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "K107"
+      ],
+      "polygons": [
+        [
+          [
+            0.2156863,
+            0.3169192
+          ],
+          [
+            0.2156863,
+            0.3276515
+          ],
+          [
+            0.2295752,
+            0.3276515
+          ],
+          [
+            0.2295752,
+            0.3169192
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R084",
+      "name": "K109",
+      "roomNumber": "K109",
+      "kind": "room",
+      "building": "K Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "K109"
+      ],
+      "polygons": [
+        [
+          [
+            0.2308007,
+            0.3295455
+          ],
+          [
+            0.2308007,
+            0.3491162
+          ],
+          [
+            0.244281,
+            0.3491162
+          ],
+          [
+            0.244281,
+            0.3295455
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R085",
+      "name": "L1",
+      "roomNumber": "L1",
+      "kind": "room",
+      "building": "L Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "L1"
+      ],
+      "polygons": [
+        [
+          [
+            0.3304739,
+            0.3137626
+          ],
+          [
+            0.3304739,
+            0.3491162
+          ],
+          [
+            0.3455882,
+            0.3491162
+          ],
+          [
+            0.3455882,
+            0.3137626
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R086",
+      "name": "L2",
+      "roomNumber": "L2",
+      "kind": "room",
+      "building": "L Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "L2"
+      ],
+      "polygons": [
+        [
+          [
+            0.3304739,
+            0.2619949
+          ],
+          [
+            0.3304739,
+            0.2979798
+          ],
+          [
+            0.3455882,
+            0.2979798
+          ],
+          [
+            0.3455882,
+            0.2619949
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R087",
+      "name": "L3",
+      "roomNumber": "L3",
+      "kind": "room",
+      "building": "L Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "L3"
+      ],
+      "polygons": [
+        [
+          [
+            0.3459967,
+            0.2613636
+          ],
+          [
+            0.379085,
+            0.2613636
+          ],
+          [
+            0.379085,
+            0.2998737
+          ],
+          [
+            0.369281,
+            0.2998737
+          ],
+          [
+            0.369281,
+            0.3169192
+          ],
+          [
+            0.3459967,
+            0.3169192
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R088",
+      "name": "L4",
+      "roomNumber": "L4",
+      "kind": "room",
+      "building": "L Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "L4"
+      ],
+      "polygons": [
+        [
+          [
+            0.3794935,
+            0.2613636
+          ],
+          [
+            0.4068627,
+            0.2613636
+          ],
+          [
+            0.4068627,
+            0.3099747
+          ],
+          [
+            0.3794935,
+            0.3099747
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R089",
+      "name": "L5",
+      "roomNumber": "L5",
+      "kind": "room",
+      "building": "L Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "L5"
+      ],
+      "polygons": [
+        [
+          [
+            0.4027778,
+            0.3099747
+          ],
+          [
+            0.3974673,
+            0.3099747
+          ],
+          [
+            0.3970588,
+            0.3175505
+          ],
+          [
+            0.3872549,
+            0.3175505
+          ],
+          [
+            0.3876634,
+            0.3491162
+          ],
+          [
+            0.4068627,
+            0.3491162
+          ],
+          [
+            0.4068627,
+            0.3377525
+          ],
+          [
+            0.4027778,
+            0.3371212
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R090",
+      "name": "L6",
+      "roomNumber": "L6",
+      "kind": "room",
+      "building": "L Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "L6"
+      ],
+      "polygons": [
+        [
+          [
+            0.373366,
+            0.3257576
+          ],
+          [
+            0.373366,
+            0.3491162
+          ],
+          [
+            0.3864379,
+            0.3491162
+          ],
+          [
+            0.3864379,
+            0.3257576
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R091",
+      "name": "L7",
+      "roomNumber": "L7",
+      "kind": "room",
+      "building": "L Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "L7"
+      ],
+      "polygons": [
+        [
+          [
+            0.3590686,
+            0.3175505
+          ],
+          [
+            0.3590686,
+            0.3402778
+          ],
+          [
+            0.3729575,
+            0.3402778
+          ],
+          [
+            0.372549,
+            0.3175505
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R092",
+      "name": "L8",
+      "roomNumber": "L8",
+      "kind": "room",
+      "building": "L Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "L8"
+      ],
+      "polygons": [
+        [
+          [
+            0.3464052,
+            0.3207071
+          ],
+          [
+            0.3464052,
+            0.3491162
+          ],
+          [
+            0.3574346,
+            0.3491162
+          ],
+          [
+            0.3574346,
+            0.3207071
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R093",
+      "name": "M1",
+      "roomNumber": "M1",
+      "kind": "room",
+      "building": "M Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "M1"
+      ],
+      "polygons": [
+        [
+          [
+            0.4387255,
+            0.354798
+          ],
+          [
+            0.4387255,
+            0.3813131
+          ],
+          [
+            0.4489379,
+            0.3813131
+          ],
+          [
+            0.4489379,
+            0.3623737
+          ],
+          [
+            0.4448529,
+            0.3617424
+          ],
+          [
+            0.4448529,
+            0.3541667
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R094",
+      "name": "M2",
+      "roomNumber": "M2",
+      "kind": "room",
+      "building": "M Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "M2"
+      ],
+      "polygons": [
+        [
+          [
+            0.4387255,
+            0.3219697
+          ],
+          [
+            0.4387255,
+            0.3402778
+          ],
+          [
+            0.4489379,
+            0.3402778
+          ],
+          [
+            0.4489379,
+            0.3219697
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R095",
+      "name": "M3",
+      "roomNumber": "M3",
+      "kind": "room",
+      "building": "M Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "M3"
+      ],
+      "polygons": [
+        [
+          [
+            0.4387255,
+            0.2714646
+          ],
+          [
+            0.4387255,
+            0.2998737
+          ],
+          [
+            0.4669118,
+            0.2998737
+          ],
+          [
+            0.4669118,
+            0.2714646
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R096",
+      "name": "M4",
+      "roomNumber": "M4",
+      "kind": "room",
+      "building": "M Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "M4"
+      ],
+      "polygons": [
+        [
+          [
+            0.4497549,
+            0.3106061
+          ],
+          [
+            0.4497549,
+            0.3402778
+          ],
+          [
+            0.4669118,
+            0.3402778
+          ],
+          [
+            0.4669118,
+            0.3106061
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R097",
+      "name": "M5",
+      "roomNumber": "M5",
+      "kind": "room",
+      "building": "M Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "M5"
+      ],
+      "polygons": [
+        [
+          [
+            0.4497549,
+            0.3541667
+          ],
+          [
+            0.4497549,
+            0.3813131
+          ],
+          [
+            0.4669118,
+            0.3813131
+          ],
+          [
+            0.4669118,
+            0.3541667
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R098",
+      "name": "N100",
+      "roomNumber": "N100",
+      "kind": "room",
+      "building": "N Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "N100"
+      ],
+      "polygons": [
+        [
+          [
+            0.5081699,
+            0.3232323
+          ],
+          [
+            0.5208333,
+            0.3232323
+          ],
+          [
+            0.5208333,
+            0.3592172
+          ],
+          [
+            0.5081699,
+            0.3592172
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R099",
+      "name": "N101",
+      "roomNumber": "N101",
+      "kind": "room",
+      "building": "N Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "N101"
+      ],
+      "polygons": [
+        [
+          [
+            0.4877451,
+            0.2960859
+          ],
+          [
+            0.4877451,
+            0.3175505
+          ],
+          [
+            0.5073529,
+            0.3175505
+          ],
+          [
+            0.5073529,
+            0.2960859
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R100",
+      "name": "N102",
+      "roomNumber": "N102",
+      "kind": "room",
+      "building": "N Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "N102"
+      ],
+      "polygons": [
+        [
+          [
+            0.4877451,
+            0.2714646
+          ],
+          [
+            0.4877451,
+            0.2948232
+          ],
+          [
+            0.5073529,
+            0.2948232
+          ],
+          [
+            0.5073529,
+            0.2714646
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R101",
+      "name": "N103",
+      "roomNumber": "N103",
+      "kind": "room",
+      "building": "N Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "N103"
+      ],
+      "polygons": [
+        [
+          [
+            0.4877451,
+            0.2481061
+          ],
+          [
+            0.4877451,
+            0.270202
+          ],
+          [
+            0.5073529,
+            0.270202
+          ],
+          [
+            0.5077614,
+            0.2481061
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R102",
+      "name": "N104",
+      "roomNumber": "N104",
+      "kind": "room",
+      "building": "N Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "N104"
+      ],
+      "polygons": [
+        [
+          [
+            0.5073529,
+            0.2247475
+          ],
+          [
+            0.4877451,
+            0.2247475
+          ],
+          [
+            0.4877451,
+            0.2468434
+          ],
+          [
+            0.5073529,
+            0.2468434
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R103",
+      "name": "N105",
+      "roomNumber": "N105",
+      "kind": "room",
+      "building": "N Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "N105"
+      ],
+      "polygons": [
+        [
+          [
+            0.5183824,
+            0.1849747
+          ],
+          [
+            0.5273693,
+            0.2032828
+          ],
+          [
+            0.5122549,
+            0.2215909
+          ],
+          [
+            0.503268,
+            0.2045455
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R104",
+      "name": "N106",
+      "roomNumber": "N106",
+      "kind": "room",
+      "building": "N Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "N106"
+      ],
+      "polygons": [
+        [
+          [
+            0.5277778,
+            0.2039141
+          ],
+          [
+            0.5126634,
+            0.2222222
+          ],
+          [
+            0.5216503,
+            0.2405303
+          ],
+          [
+            0.5367647,
+            0.2215909
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R105",
+      "name": "N107",
+      "roomNumber": "N107",
+      "kind": "room",
+      "building": "N Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "N107"
+      ],
+      "polygons": [
+        [
+          [
+            0.5371732,
+            0.2222222
+          ],
+          [
+            0.5220588,
+            0.2405303
+          ],
+          [
+            0.5310458,
+            0.2588384
+          ],
+          [
+            0.5461601,
+            0.2405303
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R106",
+      "name": "N108",
+      "roomNumber": "N108",
+      "kind": "room",
+      "building": "N Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "N108"
+      ],
+      "polygons": [
+        [
+          [
+            0.5469771,
+            0.2411616
+          ],
+          [
+            0.5318627,
+            0.260101
+          ],
+          [
+            0.5408497,
+            0.2777778
+          ],
+          [
+            0.5559641,
+            0.2588384
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R107",
+      "name": "N109",
+      "roomNumber": "N109",
+      "kind": "room",
+      "building": "N Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "N109"
+      ],
+      "polygons": [
+        [
+          [
+            0.5563725,
+            0.260101
+          ],
+          [
+            0.5416667,
+            0.2784091
+          ],
+          [
+            0.5506536,
+            0.2967172
+          ],
+          [
+            0.565768,
+            0.2777778
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R108",
+      "name": "N110",
+      "roomNumber": "N110",
+      "kind": "room",
+      "building": "N Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "N110"
+      ],
+      "polygons": [
+        [
+          [
+            0.5661765,
+            0.2790404
+          ],
+          [
+            0.5510621,
+            0.2979798
+          ],
+          [
+            0.5604575,
+            0.3162879
+          ],
+          [
+            0.5755719,
+            0.2979798
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R109",
+      "name": "N111",
+      "roomNumber": "N111",
+      "kind": "room",
+      "building": "N Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "N111"
+      ],
+      "polygons": [
+        [
+          [
+            0.5767974,
+            0.2986111
+          ],
+          [
+            0.561683,
+            0.3169192
+          ],
+          [
+            0.5702614,
+            0.334596
+          ],
+          [
+            0.5857843,
+            0.3162879
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R110",
+      "name": "N112",
+      "roomNumber": "N112",
+      "kind": "room",
+      "building": "N Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "N112"
+      ],
+      "polygons": [
+        [
+          [
+            0.5620915,
+            0.3409091
+          ],
+          [
+            0.5620915,
+            0.3623737
+          ],
+          [
+            0.5812908,
+            0.3623737
+          ],
+          [
+            0.5812908,
+            0.3409091
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R111",
+      "name": "N113",
+      "roomNumber": "N113",
+      "kind": "room",
+      "building": "N Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "N113"
+      ],
+      "polygons": [
+        [
+          [
+            0.5620915,
+            0.3642677
+          ],
+          [
+            0.5620915,
+            0.3863636
+          ],
+          [
+            0.5812908,
+            0.3863636
+          ],
+          [
+            0.5812908,
+            0.3642677
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R112",
+      "name": "N114",
+      "roomNumber": "N114",
+      "kind": "room",
+      "building": "N Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "N114"
+      ],
+      "polygons": [
+        [
+          [
+            0.5620915,
+            0.3882576
+          ],
+          [
+            0.5620915,
+            0.4103535
+          ],
+          [
+            0.5812908,
+            0.4103535
+          ],
+          [
+            0.5812908,
+            0.3882576
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R113",
+      "name": "N115",
+      "roomNumber": "N115",
+      "kind": "room",
+      "building": "N Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "N115"
+      ],
+      "polygons": [
+        [
+          [
+            0.5367647,
+            0.3194444
+          ],
+          [
+            0.5367647,
+            0.3415404
+          ],
+          [
+            0.5563725,
+            0.3415404
+          ],
+          [
+            0.5551471,
+            0.3194444
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R114",
+      "name": "N116",
+      "roomNumber": "N116",
+      "kind": "room",
+      "building": "N Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "N116"
+      ],
+      "polygons": [
+        [
+          [
+            0.5367647,
+            0.3579545
+          ],
+          [
+            0.556781,
+            0.3579545
+          ],
+          [
+            0.556781,
+            0.3768939
+          ],
+          [
+            0.5367647,
+            0.3768939
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R115",
+      "name": "N117",
+      "roomNumber": "N117",
+      "kind": "room",
+      "building": "N Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "N117"
+      ],
+      "polygons": [
+        [
+          [
+            0.5355392,
+            0.3768939
+          ],
+          [
+            0.5355392,
+            0.3945707
+          ],
+          [
+            0.556781,
+            0.395202
+          ],
+          [
+            0.556781,
+            0.3768939
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R116",
+      "name": "N123",
+      "roomNumber": "N123",
+      "kind": "room",
+      "building": "N Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "N123"
+      ],
+      "polygons": [
+        [
+          [
+            0.5208333,
+            0.3396465
+          ],
+          [
+            0.5367647,
+            0.3396465
+          ],
+          [
+            0.5367647,
+            0.3585859
+          ],
+          [
+            0.5208333,
+            0.3585859
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R117",
+      "name": "P105",
+      "roomNumber": "P105",
+      "kind": "room",
+      "building": "P Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "P105"
+      ],
+      "polygons": [
+        [
+          [
+            0.3255719,
+            0.4703283
+          ],
+          [
+            0.3251634,
+            0.4968434
+          ],
+          [
+            0.3415033,
+            0.4974747
+          ],
+          [
+            0.3415033,
+            0.4709596
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R118",
+      "name": "P106",
+      "roomNumber": "P106",
+      "kind": "room",
+      "building": "P Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "P106"
+      ],
+      "polygons": [
+        [
+          [
+            0.3247549,
+            0.469697
+          ],
+          [
+            0.3235294,
+            0.4734848
+          ],
+          [
+            0.309232,
+            0.4734848
+          ],
+          [
+            0.309232,
+            0.4766414
+          ],
+          [
+            0.3129085,
+            0.4772727
+          ],
+          [
+            0.309232,
+            0.4842172
+          ],
+          [
+            0.3129085,
+            0.4968434
+          ],
+          [
+            0.3247549,
+            0.4968434
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R119",
+      "name": "P115",
+      "roomNumber": "P115",
+      "kind": "room",
+      "building": "P Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "P115"
+      ],
+      "polygons": [
+        [
+          [
+            0.3255719,
+            0.4261364
+          ],
+          [
+            0.3251634,
+            0.4564394
+          ],
+          [
+            0.3419118,
+            0.4564394
+          ],
+          [
+            0.3419118,
+            0.4261364
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R120",
+      "name": "P116",
+      "roomNumber": "P116",
+      "kind": "room",
+      "building": "P Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "P116"
+      ],
+      "polygons": [
+        [
+          [
+            0.309232,
+            0.4261364
+          ],
+          [
+            0.309232,
+            0.4564394
+          ],
+          [
+            0.3247549,
+            0.4564394
+          ],
+          [
+            0.3247549,
+            0.4261364
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R121",
+      "name": "P117",
+      "roomNumber": "P117",
+      "kind": "room",
+      "building": "P Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "P117"
+      ],
+      "polygons": [
+        [
+          [
+            0.3223039,
+            0.4046717
+          ],
+          [
+            0.3223039,
+            0.4255051
+          ],
+          [
+            0.3419118,
+            0.4255051
+          ],
+          [
+            0.3419118,
+            0.4040404
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R122",
+      "name": "S101",
+      "roomNumber": "S101",
+      "kind": "room",
+      "building": "S Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "S101"
+      ],
+      "polygons": [
+        [
+          [
+            0.3876634,
+            0.4457071
+          ],
+          [
+            0.4064542,
+            0.4457071
+          ],
+          [
+            0.4064542,
+            0.4955808
+          ],
+          [
+            0.3876634,
+            0.4955808
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R123",
+      "name": "S102",
+      "roomNumber": "S102",
+      "kind": "room",
+      "building": "S Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "S102"
+      ],
+      "polygons": [
+        [
+          [
+            0.3647876,
+            0.4040404
+          ],
+          [
+            0.4064542,
+            0.4040404
+          ],
+          [
+            0.4064542,
+            0.4450758
+          ],
+          [
+            0.3876634,
+            0.4450758
+          ],
+          [
+            0.3876634,
+            0.4501263
+          ],
+          [
+            0.3647876,
+            0.4501263
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R124",
+      "name": "S121",
+      "roomNumber": "S121",
+      "kind": "room",
+      "building": "S Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "S121"
+      ],
+      "polygons": [
+        [
+          [
+            0.3651961,
+            0.4943182
+          ],
+          [
+            0.4064542,
+            0.4943182
+          ],
+          [
+            0.4064542,
+            0.5258838
+          ],
+          [
+            0.3651961,
+            0.5258838
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R128",
+      "name": "Boys’ Restroom",
+      "roomNumber": "BG111",
+      "kind": "facility",
+      "building": "Bow Gym",
+      "floor": null,
+      "description": "Boys’ restroom in Bow Gym.",
+      "aliases": [
+        "boys",
+        "BG111"
+      ],
+      "polygons": [
+        [
+          [
+            0.6029412,
+            0.5618687
+          ],
+          [
+            0.6531863,
+            0.5618687
+          ],
+          [
+            0.6531863,
+            0.5820707
+          ],
+          [
+            0.6029412,
+            0.5820707
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R129",
+      "name": "Yoga Room",
+      "roomNumber": "BG117",
+      "kind": "facility",
+      "building": "Bow Gym",
+      "floor": null,
+      "description": "A room in Bow Gym designated for yoga.",
+      "aliases": [
+        "yoga",
+        "BG117"
+      ],
+      "polygons": [
+        [
+          [
+            0.6531863,
+            0.5618687
+          ],
+          [
+            0.7013889,
+            0.5618687
+          ],
+          [
+            0.7013889,
+            0.5820707
+          ],
+          [
+            0.6531863,
+            0.5820707
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R133",
+      "name": "Gender-Neutral Restroom",
+      "roomNumber": "BG138",
+      "kind": "facility",
+      "building": "Bow Gym",
+      "floor": null,
+      "description": "Gender-neutral restroom in Bow Gym.",
+      "aliases": [
+        "girls",
+        "gender neutral",
+        "gender-neutral",
+        "BG138"
+      ],
+      "polygons": [
+        [
+          [
+            0.6029412,
+            0.6963384
+          ],
+          [
+            0.6433824,
+            0.6963384
+          ],
+          [
+            0.6433824,
+            0.717803
+          ],
+          [
+            0.6029412,
+            0.717803
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R134",
+      "name": "N200",
+      "roomNumber": "N200",
+      "kind": "room",
+      "building": "N Building",
+      "floor": "2",
+      "description": null,
+      "aliases": [
+        "N200"
+      ],
+      "polygons": [
+        [
+          [
+            0.6111111,
+            0.3055556
+          ],
+          [
+            0.623366,
+            0.3055556
+          ],
+          [
+            0.623366,
+            0.3238636
+          ],
+          [
+            0.6111111,
+            0.3238636
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R135",
+      "name": "N-201",
+      "roomNumber": "N201",
+      "kind": "room",
+      "building": "N Building",
+      "floor": "2",
+      "description": null,
+      "aliases": [
+        "N201",
+        "N-201"
+      ],
+      "polygons": [
+        [
+          [
+            0.5906863,
+            0.260101
+          ],
+          [
+            0.6066176,
+            0.260101
+          ],
+          [
+            0.6066176,
+            0.2840909
+          ],
+          [
+            0.5906863,
+            0.2840909
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R136",
+      "name": "N202",
+      "roomNumber": "N202",
+      "kind": "room",
+      "building": "N Building",
+      "floor": "2",
+      "description": null,
+      "aliases": [
+        "N202"
+      ],
+      "polygons": [
+        [
+          [
+            0.5902778,
+            0.2354798
+          ],
+          [
+            0.6066176,
+            0.2354798
+          ],
+          [
+            0.6066176,
+            0.2594697
+          ],
+          [
+            0.5902778,
+            0.2594697
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R137",
+      "name": "N203",
+      "roomNumber": "N203",
+      "kind": "room",
+      "building": "N Building",
+      "floor": "2",
+      "description": null,
+      "aliases": [
+        "N203"
+      ],
+      "polygons": [
+        [
+          [
+            0.5902778,
+            0.2108586
+          ],
+          [
+            0.6066176,
+            0.2108586
+          ],
+          [
+            0.6066176,
+            0.2354798
+          ],
+          [
+            0.5902778,
+            0.2354798
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R138",
+      "name": "N204",
+      "roomNumber": "N204",
+      "kind": "room",
+      "building": "N Building",
+      "floor": "2",
+      "description": null,
+      "aliases": [
+        "N204"
+      ],
+      "polygons": [
+        [
+          [
+            0.5902778,
+            0.1849747
+          ],
+          [
+            0.6066176,
+            0.1849747
+          ],
+          [
+            0.6066176,
+            0.2102273
+          ],
+          [
+            0.5902778,
+            0.2102273
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R139",
+      "name": "N-205",
+      "roomNumber": "N205",
+      "kind": "room",
+      "building": "N Building",
+      "floor": "2",
+      "description": null,
+      "aliases": [
+        "N205",
+        "N-205"
+      ],
+      "polygons": [
+        [
+          [
+            0.6045752,
+            0.1685606
+          ],
+          [
+            0.619281,
+            0.1458333
+          ],
+          [
+            0.628268,
+            0.1635101
+          ],
+          [
+            0.6127451,
+            0.1830808
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R140",
+      "name": "N206",
+      "roomNumber": "N206",
+      "kind": "room",
+      "building": "N Building",
+      "floor": "2",
+      "description": null,
+      "aliases": [
+        "N206"
+      ],
+      "polygons": [
+        [
+          [
+            0.6131536,
+            0.1843434
+          ],
+          [
+            0.629085,
+            0.1647727
+          ],
+          [
+            0.6380719,
+            0.1830808
+          ],
+          [
+            0.623366,
+            0.2032828
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R141",
+      "name": "N207",
+      "roomNumber": "N207",
+      "kind": "room",
+      "building": "N Building",
+      "floor": "2",
+      "description": null,
+      "aliases": [
+        "N207"
+      ],
+      "polygons": [
+        [
+          [
+            0.623366,
+            0.2045455
+          ],
+          [
+            0.6384804,
+            0.1843434
+          ],
+          [
+            0.6474673,
+            0.2039141
+          ],
+          [
+            0.6327614,
+            0.2222222
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R142",
+      "name": "N208",
+      "roomNumber": "N208",
+      "kind": "room",
+      "building": "N Building",
+      "floor": "2",
+      "description": null,
+      "aliases": [
+        "N208"
+      ],
+      "polygons": [
+        [
+          [
+            0.6331699,
+            0.2228535
+          ],
+          [
+            0.6482843,
+            0.2045455
+          ],
+          [
+            0.6576797,
+            0.2234848
+          ],
+          [
+            0.6425654,
+            0.2411616
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R143",
+      "name": "N209",
+      "roomNumber": "N209",
+      "kind": "room",
+      "building": "N Building",
+      "floor": "2",
+      "description": null,
+      "aliases": [
+        "N209"
+      ],
+      "polygons": [
+        [
+          [
+            0.6429739,
+            0.2424242
+          ],
+          [
+            0.6584967,
+            0.2247475
+          ],
+          [
+            0.6678922,
+            0.2436869
+          ],
+          [
+            0.6531863,
+            0.2619949
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R144",
+      "name": "N210",
+      "roomNumber": "N210",
+      "kind": "room",
+      "building": "N Building",
+      "floor": "2",
+      "description": null,
+      "aliases": [
+        "N210"
+      ],
+      "polygons": [
+        [
+          [
+            0.6535948,
+            0.2632576
+          ],
+          [
+            0.6687092,
+            0.2449495
+          ],
+          [
+            0.6756536,
+            0.2664141
+          ],
+          [
+            0.6633987,
+            0.2815657
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R145",
+      "name": "N211",
+      "roomNumber": "N211",
+      "kind": "room",
+      "building": "N Building",
+      "floor": "2",
+      "description": null,
+      "aliases": [
+        "N211"
+      ],
+      "polygons": [
+        [
+          [
+            0.6638072,
+            0.2828283
+          ],
+          [
+            0.6764706,
+            0.2676768
+          ],
+          [
+            0.6887255,
+            0.2828283
+          ],
+          [
+            0.6732026,
+            0.3005051
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R146",
+      "name": "N212",
+      "roomNumber": "N212",
+      "kind": "room",
+      "building": "N Building",
+      "floor": "2",
+      "description": null,
+      "aliases": [
+        "N212"
+      ],
+      "polygons": [
+        [
+          [
+            0.6650327,
+            0.3055556
+          ],
+          [
+            0.6846405,
+            0.3055556
+          ],
+          [
+            0.6846405,
+            0.3289141
+          ],
+          [
+            0.6650327,
+            0.3289141
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R147",
+      "name": "N213",
+      "roomNumber": "N213",
+      "kind": "room",
+      "building": "N Building",
+      "floor": "2",
+      "description": null,
+      "aliases": [
+        "N213"
+      ],
+      "polygons": [
+        [
+          [
+            0.6650327,
+            0.3295455
+          ],
+          [
+            0.6846405,
+            0.3295455
+          ],
+          [
+            0.6846405,
+            0.352904
+          ],
+          [
+            0.6650327,
+            0.352904
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R148",
+      "name": "N214",
+      "roomNumber": "N214",
+      "kind": "room",
+      "building": "N Building",
+      "floor": "2",
+      "description": null,
+      "aliases": [
+        "N214"
+      ],
+      "polygons": [
+        [
+          [
+            0.6650327,
+            0.3535354
+          ],
+          [
+            0.6846405,
+            0.3535354
+          ],
+          [
+            0.6846405,
+            0.3756313
+          ],
+          [
+            0.6650327,
+            0.3756313
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R149",
+      "name": "N215",
+      "roomNumber": "N215",
+      "kind": "room",
+      "building": "N Building",
+      "floor": "2",
+      "description": null,
+      "aliases": [
+        "N215"
+      ],
+      "polygons": [
+        [
+          [
+            0.6388889,
+            0.2859848
+          ],
+          [
+            0.6593137,
+            0.2859848
+          ],
+          [
+            0.6593137,
+            0.3080808
+          ],
+          [
+            0.6388889,
+            0.3080808
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R150",
+      "name": "N216",
+      "roomNumber": "N216",
+      "kind": "room",
+      "building": "N Building",
+      "floor": "2",
+      "description": null,
+      "aliases": [
+        "N216"
+      ],
+      "polygons": [
+        [
+          [
+            0.6384804,
+            0.3181818
+          ],
+          [
+            0.6593137,
+            0.3181818
+          ],
+          [
+            0.6593137,
+            0.342803
+          ],
+          [
+            0.6384804,
+            0.342803
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R151",
+      "name": "N217",
+      "roomNumber": "N217",
+      "kind": "room",
+      "building": "N Building",
+      "floor": "2",
+      "description": null,
+      "aliases": [
+        "N217"
+      ],
+      "polygons": [
+        [
+          [
+            0.6384804,
+            0.342803
+          ],
+          [
+            0.6593137,
+            0.342803
+          ],
+          [
+            0.6593137,
+            0.3623737
+          ],
+          [
+            0.6384804,
+            0.3623737
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R152",
+      "name": "N223",
+      "roomNumber": "N223",
+      "kind": "room",
+      "building": "N Building",
+      "floor": "2",
+      "description": null,
+      "aliases": [
+        "N223"
+      ],
+      "polygons": [
+        [
+          [
+            0.6237745,
+            0.3099747
+          ],
+          [
+            0.6384804,
+            0.3099747
+          ],
+          [
+            0.6384804,
+            0.3238636
+          ],
+          [
+            0.6237745,
+            0.3238636
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R153",
+      "name": "E01",
+      "roomNumber": "E01",
+      "kind": "room",
+      "building": "E Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "E01"
+      ],
+      "polygons": [
+        [
+          [
+            0.1944444,
+            0.4684343
+          ],
+          [
+            0.2116013,
+            0.4684343
+          ],
+          [
+            0.2116013,
+            0.4917929
+          ],
+          [
+            0.1944444,
+            0.4917929
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R154",
+      "name": "E02",
+      "roomNumber": "E02",
+      "kind": "room",
+      "building": "E Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "E02"
+      ],
+      "polygons": [
+        [
+          [
+            0.1944444,
+            0.4463384
+          ],
+          [
+            0.2116013,
+            0.4463384
+          ],
+          [
+            0.2116013,
+            0.4671717
+          ],
+          [
+            0.1944444,
+            0.4671717
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R155",
+      "name": "E03",
+      "roomNumber": "E03",
+      "kind": "room",
+      "building": "E Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "E03"
+      ],
+      "polygons": [
+        [
+          [
+            0.2120098,
+            0.4589646
+          ],
+          [
+            0.2218137,
+            0.4589646
+          ],
+          [
+            0.2218137,
+            0.4917929
+          ],
+          [
+            0.2120098,
+            0.4917929
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R156",
+      "name": "E04",
+      "roomNumber": "E04",
+      "kind": "room",
+      "building": "E Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "E04"
+      ],
+      "polygons": [
+        [
+          [
+            0.2120098,
+            0.4463384
+          ],
+          [
+            0.2181373,
+            0.4463384
+          ],
+          [
+            0.2181373,
+            0.457702
+          ],
+          [
+            0.2120098,
+            0.457702
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R157",
+      "name": "E05",
+      "roomNumber": "E05",
+      "kind": "room",
+      "building": "E Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "E05"
+      ],
+      "polygons": [
+        [
+          [
+            0.2185458,
+            0.4463384
+          ],
+          [
+            0.2218137,
+            0.4463384
+          ],
+          [
+            0.2218137,
+            0.457702
+          ],
+          [
+            0.2185458,
+            0.457702
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R158",
+      "name": "K3",
+      "roomNumber": "K3",
+      "kind": "room",
+      "building": "K Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "K3"
+      ],
+      "polygons": [
+        [
+          [
+            0.2696078,
+            0.2272727
+          ],
+          [
+            0.2781863,
+            0.2272727
+          ],
+          [
+            0.2781863,
+            0.2405303
+          ],
+          [
+            0.2696078,
+            0.2405303
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R159",
+      "name": "K4",
+      "roomNumber": "K4",
+      "kind": "room",
+      "building": "K Building",
+      "floor": null,
+      "description": null,
+      "aliases": [
+        "K4"
+      ],
+      "polygons": [
+        [
+          [
+            0.2696078,
+            0.2411616
+          ],
+          [
+            0.2781863,
+            0.2411616
+          ],
+          [
+            0.2781863,
+            0.2481061
+          ],
+          [
+            0.2696078,
+            0.2481061
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R160",
+      "name": "P201",
+      "roomNumber": "P201",
+      "kind": "room",
+      "building": "P Building",
+      "floor": "2",
+      "description": null,
+      "aliases": [
+        "201",
+        "P201"
+      ],
+      "polygons": [
+        [
+          [
+            0.2687908,
+            0.4734848
+          ],
+          [
+            0.2781863,
+            0.4734848
+          ],
+          [
+            0.2781863,
+            0.4905303
+          ],
+          [
+            0.2687908,
+            0.4905303
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R161",
+      "name": "P205",
+      "roomNumber": "P205",
+      "kind": "room",
+      "building": "P Building",
+      "floor": "2",
+      "description": null,
+      "aliases": [
+        "205",
+        "P205"
+      ],
+      "polygons": [
+        [
+          [
+            0.2781863,
+            0.4734848
+          ],
+          [
+            0.2912582,
+            0.4734848
+          ],
+          [
+            0.2912582,
+            0.4823232
+          ],
+          [
+            0.2781863,
+            0.4823232
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R162",
+      "name": "P209",
+      "roomNumber": "P209",
+      "kind": "room",
+      "building": "P Building",
+      "floor": "2",
+      "description": null,
+      "aliases": [
+        "209",
+        "P209"
+      ],
+      "polygons": [
+        [
+          [
+            0.2618464,
+            0.4728535
+          ],
+          [
+            0.2687908,
+            0.4728535
+          ],
+          [
+            0.2687908,
+            0.4905303
+          ],
+          [
+            0.2659314,
+            0.4892677
+          ],
+          [
+            0.2634804,
+            0.4861111
+          ],
+          [
+            0.2622549,
+            0.4816919
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R163",
+      "name": "P231",
+      "roomNumber": "P231",
+      "kind": "room",
+      "building": "P Building",
+      "floor": "2",
+      "description": null,
+      "aliases": [
+        "231",
+        "P231"
+      ],
+      "polygons": [
+        [
+          [
+            0.2618464,
+            0.4286616
+          ],
+          [
+            0.2716503,
+            0.4286616
+          ],
+          [
+            0.2716503,
+            0.4627525
+          ],
+          [
+            0.2618464,
+            0.4627525
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R164",
+      "name": "P233",
+      "roomNumber": "P233",
+      "kind": "room",
+      "building": "P Building",
+      "floor": "2",
+      "description": null,
+      "aliases": [
+        "233",
+        "P233"
+      ],
+      "polygons": [
+        [
+          [
+            0.2777778,
+            0.3996212
+          ],
+          [
+            0.2912582,
+            0.3996212
+          ],
+          [
+            0.2912582,
+            0.4286616
+          ],
+          [
+            0.2777778,
+            0.4286616
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "R165",
+      "name": "P238",
+      "roomNumber": "P238",
+      "kind": "room",
+      "building": "P Building",
+      "floor": "2",
+      "description": null,
+      "aliases": [
+        "238",
+        "P238"
+      ],
+      "polygons": [
+        [
+          [
+            0.2679739,
+            0.3996212
+          ],
+          [
+            0.2724673,
+            0.3996212
+          ],
+          [
+            0.2724673,
+            0.4097222
+          ],
+          [
+            0.2679739,
+            0.4097222
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "building-A",
+      "name": "A Building",
+      "kind": "building",
+      "building": null,
+      "floor": null,
+      "roomNumber": null,
+      "description": null,
+      "aliases": [
+        "A Building",
+        "A",
+        "A-BLDG"
+      ],
+      "polygons": [
+        [
+          [
+            0.2765523,
+            0.5757576
+          ],
+          [
+            0.316585,
+            0.5757576
+          ],
+          [
+            0.316585,
+            0.5890152
+          ],
+          [
+            0.3227124,
+            0.5890152
+          ],
+          [
+            0.3227124,
+            0.6054293
+          ],
+          [
+            0.3169935,
+            0.6054293
+          ],
+          [
+            0.3169935,
+            0.6199495
+          ],
+          [
+            0.2765523,
+            0.6199495
+          ]
+        ],
+        [
+          [
+            0.2765523,
+            0.6199495
+          ],
+          [
+            0.3186275,
+            0.6199495
+          ],
+          [
+            0.3231209,
+            0.6243687
+          ],
+          [
+            0.3321078,
+            0.6306818
+          ],
+          [
+            0.3390523,
+            0.6338384
+          ],
+          [
+            0.3353758,
+            0.6515152
+          ],
+          [
+            0.3296569,
+            0.6717172
+          ],
+          [
+            0.2765523,
+            0.6717172
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "building-B",
+      "name": "B Building",
+      "kind": "building",
+      "building": null,
+      "floor": null,
+      "roomNumber": null,
+      "description": null,
+      "aliases": [
+        "B Building",
+        "B",
+        "B-BLDG"
+      ],
+      "polygons": [
+        [
+          [
+            0.2377451,
+            0.5290404
+          ],
+          [
+            0.2728758,
+            0.5448232
+          ],
+          [
+            0.2630719,
+            0.5877525
+          ],
+          [
+            0.2377451,
+            0.5877525
+          ]
+        ],
+        [
+          [
+            0.2144608,
+            0.5656566
+          ],
+          [
+            0.2393791,
+            0.5656566
+          ],
+          [
+            0.2393791,
+            0.5883838
+          ],
+          [
+            0.2630719,
+            0.5883838
+          ],
+          [
+            0.2630719,
+            0.6515152
+          ],
+          [
+            0.2745098,
+            0.6515152
+          ],
+          [
+            0.2745098,
+            0.6767677
+          ],
+          [
+            0.2144608,
+            0.6767677
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "building-C",
+      "name": "C Building",
+      "kind": "building",
+      "building": null,
+      "floor": null,
+      "roomNumber": null,
+      "description": null,
+      "aliases": [
+        "C Building",
+        "C",
+        "C-BLDG"
+      ],
+      "polygons": [
+        [
+          [
+            0.1658497,
+            0.5195707
+          ],
+          [
+            0.1973039,
+            0.5195707
+          ],
+          [
+            0.1973039,
+            0.6117424
+          ],
+          [
+            0.1658497,
+            0.6117424
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "building-D",
+      "name": "D Building",
+      "kind": "building",
+      "building": null,
+      "floor": null,
+      "roomNumber": null,
+      "description": null,
+      "aliases": [
+        "D Building",
+        "D",
+        "D-BLDG"
+      ],
+      "polygons": [
+        [
+          [
+            0.1180556,
+            0.5315657
+          ],
+          [
+            0.1429739,
+            0.5315657
+          ],
+          [
+            0.1429739,
+            0.5631313
+          ],
+          [
+            0.1323529,
+            0.5631313
+          ],
+          [
+            0.1323529,
+            0.5669192
+          ],
+          [
+            0.1180556,
+            0.5669192
+          ]
+        ],
+        [
+          [
+            0.1323529,
+            0.5643939
+          ],
+          [
+            0.1519608,
+            0.5643939
+          ],
+          [
+            0.1519608,
+            0.6111111
+          ],
+          [
+            0.1323529,
+            0.6111111
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "building-E",
+      "name": "E Building",
+      "kind": "building",
+      "building": null,
+      "floor": null,
+      "roomNumber": null,
+      "description": null,
+      "aliases": [
+        "E Building",
+        "E",
+        "E-BLDG"
+      ],
+      "polygons": [
+        [
+          [
+            0.193219,
+            0.4450758
+          ],
+          [
+            0.2222222,
+            0.4450758
+          ],
+          [
+            0.2222222,
+            0.4924242
+          ],
+          [
+            0.193219,
+            0.4924242
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "building-F",
+      "name": "F Building",
+      "kind": "building",
+      "building": null,
+      "floor": null,
+      "roomNumber": null,
+      "description": null,
+      "aliases": [
+        "F Building",
+        "F",
+        "F-BLDG"
+      ],
+      "polygons": [
+        [
+          [
+            0.127451,
+            0.4185606
+          ],
+          [
+            0.1633987,
+            0.4185606
+          ],
+          [
+            0.1633987,
+            0.522096
+          ],
+          [
+            0.120098,
+            0.522096
+          ],
+          [
+            0.120098,
+            0.5132576
+          ],
+          [
+            0.127451,
+            0.5132576
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "building-G",
+      "name": "G Building",
+      "kind": "building",
+      "building": null,
+      "floor": null,
+      "roomNumber": null,
+      "description": null,
+      "aliases": [
+        "G Building",
+        "G",
+        "G-BLDG"
+      ],
+      "polygons": [
+        [
+          [
+            0.1625817,
+            0.3244949
+          ],
+          [
+            0.1973039,
+            0.3244949
+          ],
+          [
+            0.1973039,
+            0.4229798
+          ],
+          [
+            0.1625817,
+            0.4229798
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "building-H",
+      "name": "H Building",
+      "kind": "building",
+      "building": null,
+      "floor": null,
+      "roomNumber": null,
+      "description": null,
+      "aliases": [
+        "H Building",
+        "H",
+        "H-BLDG"
+      ],
+      "polygons": [
+        [
+          [
+            0.0886438,
+            0.3049242
+          ],
+          [
+            0.1278595,
+            0.3049242
+          ],
+          [
+            0.1278595,
+            0.4160354
+          ],
+          [
+            0.0886438,
+            0.4160354
+          ]
+        ],
+        [
+          [
+            0.1311275,
+            0.3459596
+          ],
+          [
+            0.1629902,
+            0.3459596
+          ],
+          [
+            0.1629902,
+            0.407197
+          ],
+          [
+            0.1311275,
+            0.407197
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "building-J",
+      "name": "J Building",
+      "kind": "building",
+      "building": null,
+      "floor": null,
+      "roomNumber": null,
+      "description": null,
+      "aliases": [
+        "J Building",
+        "J",
+        "J-BLDG"
+      ],
+      "polygons": [
+        [
+          [
+            0.0976307,
+            0.1969697
+          ],
+          [
+            0.2001634,
+            0.1969697
+          ],
+          [
+            0.2001634,
+            0.3049242
+          ],
+          [
+            0.0976307,
+            0.3049242
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "building-K",
+      "name": "K Building",
+      "kind": "building",
+      "building": null,
+      "floor": null,
+      "roomNumber": null,
+      "description": null,
+      "aliases": [
+        "K Building",
+        "K",
+        "K-BLDG"
+      ],
+      "polygons": [
+        [
+          [
+            0.2140523,
+            0.2190657
+          ],
+          [
+            0.245915,
+            0.2190657
+          ],
+          [
+            0.245915,
+            0.3699495
+          ],
+          [
+            0.2140523,
+            0.3699495
+          ]
+        ],
+        [
+          [
+            0.2463235,
+            0.2064394
+          ],
+          [
+            0.2802288,
+            0.2064394
+          ],
+          [
+            0.2802288,
+            0.3743687
+          ],
+          [
+            0.2463235,
+            0.3743687
+          ]
+        ],
+        [
+          [
+            0.2822712,
+            0.2525253
+          ],
+          [
+            0.3153595,
+            0.2525253
+          ],
+          [
+            0.3153595,
+            0.3585859
+          ],
+          [
+            0.2822712,
+            0.3585859
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "building-L",
+      "name": "L Building",
+      "kind": "building",
+      "building": null,
+      "floor": null,
+      "roomNumber": null,
+      "description": null,
+      "aliases": [
+        "L Building",
+        "L",
+        "L-BLDG"
+      ],
+      "polygons": [
+        [
+          [
+            0.3243464,
+            0.1994949
+          ],
+          [
+            0.4133987,
+            0.1994949
+          ],
+          [
+            0.4133987,
+            0.3585859
+          ],
+          [
+            0.3243464,
+            0.3585859
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "building-M",
+      "name": "M Building",
+      "kind": "building",
+      "building": null,
+      "floor": null,
+      "roomNumber": null,
+      "description": null,
+      "aliases": [
+        "M Building",
+        "M",
+        "M-BLDG"
+      ],
+      "polygons": [
+        [
+          [
+            0.4321895,
+            0.2102273
+          ],
+          [
+            0.4738562,
+            0.2102273
+          ],
+          [
+            0.4738562,
+            0.3945707
+          ],
+          [
+            0.4321895,
+            0.3945707
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "building-N",
+      "name": "N Building",
+      "kind": "building",
+      "building": null,
+      "floor": null,
+      "roomNumber": null,
+      "description": null,
+      "aliases": [
+        "N Building",
+        "N",
+        "N-BLDG"
+      ],
+      "polygons": [
+        [
+          [
+            0.4869281,
+            0.2241162
+          ],
+          [
+            0.5044935,
+            0.2241162
+          ],
+          [
+            0.5044935,
+            0.3200758
+          ],
+          [
+            0.4869281,
+            0.3200758
+          ]
+        ],
+        [
+          [
+            0.502451,
+            0.1938131
+          ],
+          [
+            0.5191993,
+            0.1830808
+          ],
+          [
+            0.5784314,
+            0.3137626
+          ],
+          [
+            0.5637255,
+            0.3358586
+          ]
+        ],
+        [
+          [
+            0.5106209,
+            0.3188131
+          ],
+          [
+            0.5563725,
+            0.3188131
+          ],
+          [
+            0.5563725,
+            0.3617424
+          ],
+          [
+            0.5861928,
+            0.3617424
+          ],
+          [
+            0.5861928,
+            0.4109848
+          ],
+          [
+            0.5310458,
+            0.4109848
+          ],
+          [
+            0.5310458,
+            0.3642677
+          ],
+          [
+            0.5106209,
+            0.3642677
+          ]
+        ],
+        [
+          [
+            0.5890523,
+            0.1792929
+          ],
+          [
+            0.6115196,
+            0.1792929
+          ],
+          [
+            0.6115196,
+            0.2853535
+          ],
+          [
+            0.5890523,
+            0.2853535
+          ]
+        ],
+        [
+          [
+            0.6094771,
+            0.1622475
+          ],
+          [
+            0.620915,
+            0.1445707
+          ],
+          [
+            0.6948529,
+            0.2847222
+          ],
+          [
+            0.6797386,
+            0.3049242
+          ]
+        ],
+        [
+          [
+            0.6094771,
+            0.2840909
+          ],
+          [
+            0.6343954,
+            0.2840909
+          ],
+          [
+            0.6343954,
+            0.3276515
+          ],
+          [
+            0.6609477,
+            0.3276515
+          ],
+          [
+            0.6609477,
+            0.3049242
+          ],
+          [
+            0.6940359,
+            0.3049242
+          ],
+          [
+            0.6940359,
+            0.3794192
+          ],
+          [
+            0.6339869,
+            0.3794192
+          ],
+          [
+            0.6339869,
+            0.3276515
+          ],
+          [
+            0.6094771,
+            0.3276515
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "building-P",
+      "name": "P Building",
+      "kind": "building",
+      "building": null,
+      "floor": null,
+      "roomNumber": null,
+      "description": null,
+      "aliases": [
+        "P Building",
+        "P",
+        "P-BLDG"
+      ],
+      "polygons": [
+        [
+          [
+            0.3047386,
+            0.395202
+          ],
+          [
+            0.3455882,
+            0.395202
+          ],
+          [
+            0.3455882,
+            0.5044192
+          ],
+          [
+            0.3047386,
+            0.5044192
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "building-S",
+      "name": "S Building",
+      "kind": "building",
+      "building": null,
+      "floor": null,
+      "roomNumber": null,
+      "description": null,
+      "aliases": [
+        "S Building",
+        "S",
+        "S-BLDG"
+      ],
+      "polygons": [
+        [
+          [
+            0.3627451,
+            0.4015152
+          ],
+          [
+            0.5155229,
+            0.4015152
+          ],
+          [
+            0.5155229,
+            0.5334596
+          ],
+          [
+            0.3627451,
+            0.5334596
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "building-BG",
+      "name": "Bow Gym",
+      "kind": "building",
+      "building": null,
+      "floor": null,
+      "roomNumber": null,
+      "description": "Campus gymnasium. The GunnMap directory lists a yoga room and restrooms in this building.",
+      "aliases": [
+        "Bow Gym",
+        "BG",
+        "BG-BLDG",
+        "BG Building",
+        "Bow Gymnasium"
+      ],
+      "polygons": [
+        [
+          [
+            0.5796569,
+            0.5549242
+          ],
+          [
+            0.7079248,
+            0.5549242
+          ],
+          [
+            0.7079248,
+            0.7266414
+          ],
+          [
+            0.5796569,
+            0.7266414
+          ]
+        ]
+      ]
+    }
+  ]
+}

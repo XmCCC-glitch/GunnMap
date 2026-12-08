@@ -1,0 +1,15 @@
+{
+  "name": "Atrium Mall",
+  "mapTitle": "Floor map",
+  "featuredPlaceIDs": ["bookshop", "cafe", "market", "gallery", "sports", "guest-services"],
+  "mapWidth": 0,
+  "mapHeight": 0,
+  "places": [
+    {"id":"bookshop","name":"Bookshop","kind":"facility","building":"North walk","description":"Books, stationery, and gifts on the north side of the atrium.","aliases":["books","bookstore","stationery","gifts"],"polygons":[]},
+    {"id":"cafe","name":"Café","kind":"facility","building":"South walk","description":"Coffee and pastries along the south side of the atrium.","aliases":["coffee","coffee shop","cafe","pastries","drink"],"polygons":[]},
+    {"id":"market","name":"Market","kind":"facility","building":"East walk","description":"Groceries, snacks, and takeaway on the east side of the atrium.","aliases":["groceries","food","snacks","supermarket"],"polygons":[]},
+    {"id":"gallery","name":"Gallery","kind":"facility","building":"West walk","description":"A small art exhibition near the northwest corner.","aliases":["art","exhibit","exhibition"],"polygons":[]},
+    {"id":"sports","name":"Sports","kind":"facility","building":"East walk","description":"Athletic clothing and equipment near the northeast corner.","aliases":["sportswear","running","athletic equipment"],"polygons":[]},
+    {"id":"guest-services","name":"Guest Services","kind":"facility","building":"West walk","description":"The information desk on the west side of the atrium.","aliases":["information","info desk","customer service","lost and found","help desk"],"polygons":[]}
+  ]
+}

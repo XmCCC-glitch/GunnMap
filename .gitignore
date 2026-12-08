@@ -1,0 +1,15 @@
+.DS_Store
+DerivedData/
+.build/
+xcuserdata/
+*.xcuserstate
+__pycache__/
+.venv/
+.env
+*.xcodebuild.log
+
+# Personal capture and reconstruction data
+*.mov
+*.MOV
+HomeScan/
+LocalWalkthrough/

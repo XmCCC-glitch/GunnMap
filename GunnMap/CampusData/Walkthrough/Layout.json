@@ -1,0 +1,142 @@
+{
+  "width": 480,
+  "height": 1000,
+  "focal": 351,
+  "horizon": 448,
+  "eyeHeight": 1.62,
+  "size": 4,
+  "start": "entrance",
+  "heading": 0,
+  "directions": [
+    [
+      0,
+      -1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      -1,
+      0
+    ]
+  ],
+  "tiles": {
+    "entrance": {
+      "grid": [
+        0,
+        2
+      ],
+      "eye": [
+        0.88,
+        0.56
+      ]
+    },
+    "passage": {
+      "grid": [
+        0,
+        1
+      ]
+    },
+    "corner": {
+      "grid": [
+        0,
+        0
+      ]
+    },
+    "classroom": {
+      "grid": [
+        1,
+        0
+      ]
+    },
+    "office": {
+      "grid": [
+        2,
+        0
+      ]
+    },
+    "library": {
+      "grid": [
+        3,
+        0
+      ]
+    }
+  },
+  "doors": {
+    "R135": {
+      "tile": "entrance",
+      "side": 1
+    },
+    "R139": {
+      "tile": "classroom",
+      "side": 0
+    }
+  },
+  "markers": {
+    "entrance:0": {
+      "R135": [
+        449.1,
+        463.02,
+        1.87
+      ]
+    },
+    "entrance:1": {},
+    "entrance:2": {},
+    "entrance:3": {},
+    "passage:0": {},
+    "passage:1": {},
+    "passage:2": {},
+    "passage:3": {},
+    "corner:0": {},
+    "corner:1": {
+      "R139": [
+        65.03,
+        455.02,
+        4.0
+      ]
+    },
+    "corner:2": {
+      "R135": [
+        135.38,
+        452.2,
+        6.69
+      ]
+    },
+    "corner:3": {},
+    "classroom:0": {
+      "R139": [
+        240.0,
+        462.08,
+        1.99
+      ]
+    },
+    "classroom:1": {},
+    "classroom:2": {},
+    "classroom:3": {},
+    "office:0": {},
+    "office:1": {},
+    "office:2": {},
+    "office:3": {
+      "R139": [
+        414.97,
+        455.02,
+        4.0
+      ]
+    },
+    "library:0": {},
+    "library:1": {},
+    "library:2": {},
+    "library:3": {
+      "R139": [
+        327.49,
+        451.51,
+        8.0
+      ]
+    }
+  }
+}
